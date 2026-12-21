@@ -1,0 +1,57 @@
+{
+  "id": "P050",
+  "order": 50,
+  "slug": "project-iron",
+  "legacyRedirects": [
+    "portfolio/pages/P050_Iron.html"
+  ],
+  "title": "Project Iron",
+  "cardTitle": "Project Iron",
+  "category": "Cinematic",
+  "client": "Unnamed",
+  "studio": "",
+  "date": "2019-07-07",
+  "projectUrl": null,
+  "projectUrlLabel": "Unreleased",
+  "coverImage": "assets/images/portfolio/Iron.webp",
+  "bgImage": "assets/images/portfolio/Iron.webp",
+  "role": "3D Generalist & Texture Artist | Contractor",
+  "stack": [
+    "Maya",
+    "Redshift",
+    "Substance Designer",
+    "Fusion Studio"
+  ],
+  "focus": [
+    "Asset Ingestion and Pipeline Integration",
+    "Texture Enhancement",
+    "Set Dressing",
+    "Render Setup and Compositing"
+  ],
+  "video": null,
+  "seoDescription": "Project Iron (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist & Texture Artist | Contractor. Stack: Maya, Redshift, Substance Designer.",
+  "summary": "A 60-second cinematic announcement trailer for a mobile game title.\nMy role focused on ingesting diverse external assets, rebuilding and significantly upgrading their texture quality inside Substance Designer\nto meet high visual standards, and integrating them into our internal Maya, Redshift pipeline.\nAdditionally, I supported the backend of production through environment layout, technical render layering, and shot compositing.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Asset Ingestion and Pipeline Integration",
+      "body": "I took charge of importing external 3D models into the studio's workflow, restructuring hierarchy data and shading networks for native compatibility."
+    },
+    {
+      "title": "Texture Remastering, Lookdev",
+      "body": "I utilized Substance Designer to upgrade, re-author, and polish incoming texture maps,\nimproving surface details and material responses to elevate the overall visual quality under Redshift rendering."
+    },
+    {
+      "title": "Set Assembly, Set Dressing",
+      "body": "I assisted in populating and arranging the digital environments, ensuring asset placement aligned with the project's art direction and shot layouts."
+    },
+    {
+      "title": "Render Layers, Technical AOVs",
+      "body": "I configured the final render scenes, setting up multi-pass AOV layouts and custom utility masks to streamline the post-production handoff."
+    },
+    {
+      "title": "Shot Compositing",
+      "body": "I performed final image integration for a selection of shots inside Fusion Studio, combining the optimized 3D renders with grading and atmospheric elements."
+    }
+  ]
+}

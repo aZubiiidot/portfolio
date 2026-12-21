@@ -1,0 +1,40 @@
+<div class="container">
+  <div class="px-2 px-md-5 py-4 py-md-5" style="max-width: 840px;">
+    <article class="mt-5 pt-3">
+      <header class="mb-4" data-reveal>
+        <nav aria-label="Breadcrumb" class="mb-3 small">
+          <a href="/" class="text-muted text-decoration-none">Home</a>
+          <span class="mx-2 text-muted">/</span>
+          <a href="/blog/" class="text-muted text-decoration-none">Blog</a>
+          <span class="mx-2 text-muted">/</span>
+          <span class="text-white">{{TITLE}}</span>
+        </nav>
+
+        <div class="post-meta d-flex flex-wrap gap-3 my-3 text-muted small">
+          <span class="post-category d-inline-flex align-items-center gap-1">{{ICON_FOLDER}} {{CATEGORY}}</span>
+          <span class="meta-day d-inline-flex align-items-center gap-1">{{ICON_CLOCK}} <time datetime="{{DATE_ISO}}">{{DATE_DISPLAY}}</time></span>
+          <span class="d-inline-flex align-items-center gap-1">{{ICON_HOURGLASS}} {{READING_TIME}}</span>
+        </div>
+
+        <h1 class="name mb-4 txt-fx slide-up text-uppercase">{{TITLE}}</h1>
+
+        {{HERO_MEDIA_HTML}}
+      </header>
+
+      <div class="post-content py-3">
+        <div class="post-description">
+          {{BODY_HTML}}
+        </div>
+      </div>
+
+      {{RELATED_PROJECTS_HTML}}
+
+      <div class="section-divider" data-reveal></div>
+
+      <nav class="view-all-container d-flex justify-content-between align-items-center flex-wrap gap-2" aria-label="Blog navigation" data-reveal>
+        <a href="/blog/" class="btn btn-dark px-4 py-3">Back to Blog</a>
+        <a href="/contact/" class="btn btn-dark px-4 py-3">Contact Me</a>
+      </nav>
+    </article>
+  </div>
+</div>

@@ -1,0 +1,59 @@
+{
+  "id": "P170",
+  "order": 170,
+  "slug": "the-alters",
+  "legacyRedirects": [
+    "portfolio/pages/P170_The Alters.html",
+    "portfolio/pages/P170_The_Alters.html"
+  ],
+  "title": "The Alters",
+  "cardTitle": "The Alters",
+  "category": "Cinematic",
+  "client": "11bit Studios",
+  "studio": "Ionart Studios",
+  "date": "2022-06-06",
+  "projectUrl": "https://11bitstudios.com/games/the-alters/",
+  "projectUrlLabel": "11bitstudios.com",
+  "coverImage": "assets/images/portfolio/The_Alters.webp",
+  "bgImage": "assets/images/backgrounds/ALTERS_BG.webp",
+  "role": "3D Generalist / Technical Artist",
+  "stack": [
+    "Houdini",
+    "Redshift",
+    "Maya",
+    "HDA Development"
+  ],
+  "focus": [
+    "Maya to Houdini Ingest Pipeline",
+    "Project Specific HDA Creation",
+    "Lookdev",
+    "Set Dressing and Rendering"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "au_ek16Bm-o",
+    "aspect": "16x9",
+    "title": "The Alters — Video Breakdown / Trailer"
+  },
+  "seoDescription": "The Alters (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist / Technical Artist. Stack: Houdini, Redshift, Maya, HDA Development.",
+  "summary": "This project was a 120 second cinematic announcement trailer for a high-profile video game client.\nOperating under strict, industry-standard visual expectations but with a reasonable deadline,\nthe production relied on a Maya and Houdini pipeline.\nMy role focused on supporting the asset ingest and layout workflow. Working within Houdini’s\nOBJ context and rendering with Redshift, I built custom digital assets (HDAs) to bridge the gap between Maya animations and Houdini,\ntook charge of lookdev and set dressing for various environments, and managed the technical render outputs for the compositing team.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Pipeline Tool Development (HDAs)",
+      "body": "To streamline the layout and animation transfer from Maya to Houdini, I developed multiple custom Houdini Digital Assets (HDAs).\nThese tools automated the ingest and alignment of animation caches and layout data, significantly reducing manual setup time."
+    },
+    {
+      "title": "Asset Ingest and Lookdev",
+      "body": "I was responsible for importing 3D assets from external software into Houdini, reconstructing their material networks, and performing look development\nspecifically optimized for the Redshift render engine to maintain the trailer's premium visual quality."
+    },
+    {
+      "title": "Set Dressing, Scene Assembly",
+      "body": "Working within Houdini's OBJ context, I assembled and dressed several environments for the cinematic,\npositioning assets according to the established art direction and preparing the scenes for lighting."
+    },
+    {
+      "title": "Render Management",
+      "body": "I set up the final render parameters and optimization in Redshift.\nI structured the render passes and generated comprehensive utility AOVs,\nensuring the compositors had all the necessary layers for precise final adjustments."
+    }
+  ]
+}

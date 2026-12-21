@@ -1,0 +1,63 @@
+{
+  "id": "P160",
+  "order": 160,
+  "slug": "frostpunk-2",
+  "legacyRedirects": [
+    "portfolio/pages/P160_Frostpunk.html"
+  ],
+  "title": "Frostpunk 2",
+  "cardTitle": "Frostpunk 2",
+  "category": "Cinematic",
+  "client": "11bit Studios",
+  "studio": "Ionart Studios",
+  "date": "2022-12-16",
+  "projectUrl": "https://11bitstudios.com/games/frostpunk-2/",
+  "projectUrlLabel": "11bitstudios.com",
+  "coverImage": "assets/images/portfolio/Frostpunk_2.webp",
+  "bgImage": "assets/images/backgrounds/FP2_BG.webp",
+  "role": "Pipeline Support / Lighting and Render Specialist",
+  "stack": [
+    "Houdini (Early Solaris/USD)",
+    "Redshift",
+    "Maya",
+    "Python / USD Custom Node Development"
+  ],
+  "focus": [
+    "Custom Redshift LOP Node Engineering",
+    "Early USD Pipeline Adoption",
+    "Maya to Houdini Animation Sync",
+    "Asset Lookdev",
+    "Full Render and AOV Management"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "oPe_zsYBPgs",
+    "aspect": "16x9",
+    "title": "Frostpunk 2 — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Frostpunk 2 (Cinematic) breakdown by Jákli-Pallai István — Pipeline Support / Lighting and Render Specialist. Stack: Houdini (Early Solaris/USD), Redshift.",
+  "summary": "This project was a 90-second, story-driven cinematic teaser for a high-profile game client,\nproduced under high-quality standards and reasonable deadlines.\nThis production marked our studio's transitional \"hybrid\" step into Houdini’s Solaris and USD-based ecosystem.\nBecause the official Redshift integration for Solaris was highly experimental and lacked production-ready features at the time,\nI engineered a custom Redshift render LOP node from scratch using base USD primitives and the Redshift documentation.\nThis custom node successfully resolved production bottlenecks, enabling full AOV generation, Light ID layers, matte breakdowns,\nand stable rendering across a large production team.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Custom Redshift Render LOP Development",
+      "body": "I designed and implemented a custom rendering node inside Solaris to overcome the limitations of the early Redshift Hydra integration.\nI built a functional setup that managed comprehensive utility AOVs, Light ID grouping for post-lighting control,\nand custom matte extractions, creating a stable rendering foundation for the entire team."
+    },
+    {
+      "title": "Early USD Pipeline, Lookdev Integration",
+      "body": "As this was my first major project utilizing Solaris, I spearheaded the look development and USD asset integration pipeline.\nI managed the ingestion of external assets, rebuilt their shading networks within the USD context,\nand ensured consistent visual fidelity under the new real-time layout workflow."
+    },
+    {
+      "title": "Maya to Houdini Animation Synchronization",
+      "body": "I oversaw the massive volume of character animation data moving between Maya and Houdini.\nI ensured that all layout and character cache updates propagated smoothly into the Solaris stages\nwithout breaking the existing USD hierarchies."
+    },
+    {
+      "title": "Full Render Layer and AOV Management",
+      "body": "I took full ownership of the technical rendering phase.\nI structured the entire scene breakdown, optimized the render settings for Redshift, and delivered clean,\nhighly segmented layers and AOVs to the compositing department."
+    },
+    {
+      "title": "Review Pipeline and Team Collaboration",
+      "body": "Working within a large, multi-disciplinary team, I managed the daily playblasts and review cuts,\nensuring strict quality control and technical compliance before delivering intermediate versions to supervisors."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "P150",
+  "order": 150,
+  "slug": "the-valiant-ingame-cutscenes",
+  "legacyRedirects": [
+    "portfolio/pages/P150_CNR.html"
+  ],
+  "title": "The Valiant — In-Game Cutscenes",
+  "cardTitle": "The Valiant - Cutscenes",
+  "category": "In-Game Cutscenes",
+  "client": "KITE Games",
+  "studio": "Ionart Studios",
+  "date": "2022-05-20",
+  "projectUrl": "https://kite-games.com/",
+  "projectUrlLabel": "kite-games.com",
+  "coverImage": "assets/images/portfolio/CNR.webp",
+  "bgImage": "assets/images/backgrounds/CNR_BG.webp",
+  "role": "Lead VFX / Motion Generalist and Technical Contact",
+  "stack": [
+    "Fusion Studio",
+    "Photoshop",
+    "Encoding and Delivery"
+  ],
+  "focus": [
+    "End-to-End Cutscene Production",
+    "2.5D Parallax Animation",
+    "Camera Choreography",
+    "Multi-Layer Compositing",
+    "Direct Client and Art Direction Communication"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "vtSJ6yM-yKc",
+    "aspect": "16x9",
+    "title": "The Valiant - Cutscenes — Video Breakdown / Trailer"
+  },
+  "seoDescription": "The Valiant - Cutscenes (In-Game Cutscenes) breakdown by Jákli-Pallai István — Lead VFX / Motion Generalist and Technical Contact. Stack: Fusion Studio.",
+  "summary": "This long-term project ran parallel to the development of the strategy game The Valiant.\nOver several years, I took full ownership of creating the game’s 13 narrative cinematic cutscenes,\nbridging the chapters of the story.\nWorking in a highly independent and collaborative setup, I served as the primary technical and creative contact for the studio,\nmanaging the entire production pipeline from raw asset ingest to final delivery.\nThe project required transforming flat, layered 2D artwork into immersive, animated 2.5D cinematic sequences with deep parallax effects,\nestablishing a rich, story-driven atmosphere that aligned perfectly with the game's overall aesthetic.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Direct Creative and Technical Collaboration",
+      "body": "I managed the continuous feedback loops and technical alignment directly with the Art Director and 2D artists at KITE Games.\nThis close partnership ensured a smooth asset-delivery pipeline and allowed us to iterate quickly on visual storytelling and style updates throughout the years."
+    },
+    {
+      "title": "2.5D Parallax Animation and Scene Assembly",
+      "body": "I ingested complex, multi-layered Photoshop files into Fusion Studio, restructuring them into dynamic 2.5D spaces.\nI choreographed the cinematic virtual cameras, animated individual layers, and applied custom motion paths to bring the static illustrations\nto life with realistic depth, motion and cinematic pacing."
+    },
+    {
+      "title": "Atmospheric Tinting and Color Integration",
+      "body": "Since the source artwork arrived primarily in grayscale, I took charge of the full digital grading and tinting process.\nFollowing the director’s stylistic guidance, I mapped out specific color palettes for each scene,\nblending the separate layers into a visually cohesive and moody final look."
+    },
+    {
+      "title": "VFX, Finishing and Mastering",
+      "body": "I enhanced the cutscenes with subtle visual effects, atmospheric elements, and lighting tweaks inside Fusion to glue the layers together.\nI also managed the entire mastering pipeline, handling the final encoding and formatting to guarantee flawless\nplayback within the game engine's delivery specifications."
+    }
+  ]
+}

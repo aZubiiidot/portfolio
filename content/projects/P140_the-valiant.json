@@ -1,0 +1,63 @@
+{
+  "id": "P140",
+  "order": 140,
+  "slug": "the-valiant",
+  "legacyRedirects": [
+    "portfolio/pages/P140_The_Valiant.html"
+  ],
+  "title": "The Valiant",
+  "cardTitle": "The Valiant",
+  "category": "Cinematic",
+  "client": "KITE Games",
+  "studio": "Ionart Studios",
+  "date": "2022-03-15",
+  "projectUrl": "https://kite-games.com/",
+  "projectUrlLabel": "kite-games.com",
+  "coverImage": "assets/images/portfolio/The_Valiant.webp",
+  "bgImage": "assets/images/backgrounds/TV_BG.webp",
+  "role": "3D Generalist / Technical Artist",
+  "stack": [
+    "Houdini",
+    "Redshift",
+    "Maya",
+    "MEL Scripting",
+    "HDA Development"
+  ],
+  "focus": [
+    "Character Pipeline and Animation Ingest",
+    "Custom HDA and MEL Tooling",
+    "Lookdev and Shading",
+    "Rendering and Technical AOVs"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "pIvZzyzGEhs",
+    "aspect": "16x9",
+    "title": "The Valiant — Video Breakdown / Trailer"
+  },
+  "seoDescription": "The Valiant (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist / Technical Artist. Stack: Houdini, Redshift, Maya, MEL Scripting, HDA Development.",
+  "summary": "This project was the official cinematic announcement trailer for KITE Games' strategy title,\nfeaturing intensive character animation and detailed visual effects.\nOperating within a Maya to Houdini to Redshift pipeline, I took full technical ownership of the animation ingest and character cache preparation workflow.\nI was responsible for ensuring that all character caches, custom animations, hair grooms, and secondary simulations transferred flawlessly from Maya into Houdini,\ncreating a stable, fully optimized foundation for the lighting and rendering stages.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Animation Pipeline and Tooling",
+      "body": "To streamline the massive volume of character data moving between Maya and Houdini, I developed a suite of utility tools.\nThis included writing custom MEL scripts on the Maya side for clean exports, and engineering dedicated Houdini Digital Assets (HDAs)\nto automate the rebuilding, alignment, and assignment of character caches, dynamic hair simulations, and clothing setups."
+    },
+    {
+      "title": "Asset Ingest, Lookdev and Shading",
+      "body": "I managed the technical setup and material conversion for incoming 3D assets.\nI rebuilt and optimized complex shading networks inside Redshift, ensuring that both characters and environment elements maintained consistent\nlook development under varying production lighting setups."
+    },
+    {
+      "title": "Set Dressing and Scene Assembly",
+      "body": "I assisted the layout team in environment assembly and set dressing within Houdini, ensuring all background and foreground elements aligned precisely\nwith the choreographed character performances."
+    },
+    {
+      "title": "Render Optimizations and Technical AOVs",
+      "body": "I played a major role in organizing the final render passes and layer breakdowns.\nI structured highly detailed utility AOVs and custom passes to provide the Nuke compositing\nteam with maximum flexibility and control over the final integration."
+    },
+    {
+      "title": "Review Media",
+      "body": "I supervised rendering and assembly of the daily playblasts and review cuts, maintaining a clear and structured technical overview of shot\nprogress for internal reviews and director feedback."
+    }
+  ]
+}

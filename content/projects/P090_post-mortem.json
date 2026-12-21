@@ -1,0 +1,45 @@
+{
+  "id": "P090",
+  "order": 90,
+  "slug": "post-mortem",
+  "legacyRedirects": [
+    "portfolio/pages/P090_Post_Mortem.html"
+  ],
+  "title": "Post Mortem",
+  "cardTitle": "Post Mortem",
+  "category": "Movie",
+  "client": "InterCom",
+  "studio": "Ionart Studios",
+  "date": "2020-10-06",
+  "projectUrl": "https://www.imdb.com/title/tt9834506/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Post_Mortem.webp",
+  "bgImage": "assets/images/backgrounds/PM_BG.webp",
+  "role": "Assist VFX Compositor",
+  "stack": [
+    "Fusion Studio"
+  ],
+  "focus": [
+    "Clean-up",
+    "Basic Compositing Support"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "nupClEJHREo",
+    "aspect": "16x9",
+    "title": "Post Mortem — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Post Mortem (Movie) breakdown by Jákli-Pallai István — Assist VFX Compositor. Stack: Fusion Studio. Focus: Clean-up, Basic Compositing Support.",
+  "summary": "A feature-length horror film where I provided targeted, high-turnaround visual effects support.\nMy role was focused on executing minor digital clean-up and assisting the core compositing team inside Fusion Studio on a select number of shots.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "VFX Clean-up",
+      "body": "I performed basic paint and clean-up tasks inside Fusion Studio, removing production gear or artifacts from the plates."
+    },
+    {
+      "title": "Compositing Support",
+      "body": "I assisted in the technical preparation of plates and supported the downstream compositing workflow under the supervision of the senior VFX team."
+    }
+  ]
+}

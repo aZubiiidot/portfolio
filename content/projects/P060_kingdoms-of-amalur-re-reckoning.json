@@ -1,0 +1,58 @@
+{
+  "id": "P060",
+  "order": 60,
+  "slug": "kingdoms-of-amalur-re-reckoning",
+  "legacyRedirects": [
+    "portfolio/pages/P060_Kingdoms_of_Amalur_Re_Reckoning.html"
+  ],
+  "title": "Kingdoms of Amalur: Re-Reckoning",
+  "cardTitle": "Kingdoms of Amalur: Re-Reckoning",
+  "category": "Cinematic",
+  "client": "THQ Nordic",
+  "studio": "Ionart Studios",
+  "date": "2020-07-01",
+  "projectUrl": "https://kingdomsofamalur.thqnordic.com/",
+  "projectUrlLabel": "kingdomsofamalur.thqnordic.com",
+  "coverImage": "assets/images/portfolio/Kingdoms_of_Amalur_Re_Reckoning.webp",
+  "bgImage": "assets/images/backgrounds/AMA_BG.webp",
+  "role": "3D Generalist - Render, Lookdev",
+  "stack": [
+    "Maya",
+    "Redshift",
+    "MEL"
+  ],
+  "focus": [
+    "Concept to 3D Set Dressing",
+    "Shading and Lookdev",
+    "Render Optimization",
+    "AOVs",
+    "Management"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "bowKERo9Lq8",
+    "aspect": "16x9",
+    "title": "Kingdoms of Amalur: Re-Reckoning — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Kingdoms of Amalur: Re-Reckoning (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist - Render, Lookdev. Stack: Maya, Redshift, MEL.",
+  "summary": "A 60-second cinematic announcement trailer for a video game title.\nUtilizing a native Maya and Redshift pipeline, my role focused on translating 2D concept art into fully realized 3D environments,\ntaking responsibility for the complete look development, scene layout, and technical render preparation stages.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Concept-Driven Set Dressing and Assembly",
+      "body": "I analyzed the concept artists' designs to populate and dress the digital sets, organizing and placing both library\nassets and custom elements to match the approved composition and depth."
+    },
+    {
+      "title": "Shading, Lookdev",
+      "body": "I built and fine-tuned complex material networks inside Redshift, establishing the final visual style, surface\nproperties, and texture responses for environment assets."
+    },
+    {
+      "title": "Scene Optimization, Render Management",
+      "body": "I managed the technical scene assembly, optimizing heavy geometry and Redshift sampling settings to maximize\nrender efficiency under production deadlines."
+    },
+    {
+      "title": "Render Pass Segmentation",
+      "body": "I structured the final render layers, creating comprehensive technical utility passes and custom AOVs to provide\nmaximum control for the compositing team."
+    }
+  ]
+}

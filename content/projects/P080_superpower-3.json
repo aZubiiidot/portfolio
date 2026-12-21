@@ -1,0 +1,57 @@
+{
+  "id": "P080",
+  "order": 80,
+  "slug": "superpower-3",
+  "legacyRedirects": [
+    "portfolio/pages/P080_SuperPower_3.html"
+  ],
+  "title": "SuperPower 3",
+  "cardTitle": "SuperPower 3",
+  "category": "Cinematic",
+  "client": "THQ Nordic",
+  "studio": "Ionart Studios",
+  "date": "2021-09-03",
+  "projectUrl": "https://superpower3.thqnordic.com/",
+  "projectUrlLabel": "superpower3.thqnordic.com/",
+  "coverImage": "assets/images/portfolio/SuperPower_3.webp",
+  "bgImage": "assets/images/backgrounds/SP3_BG.webp",
+  "role": "3D Generalist",
+  "stack": [
+    "Maya",
+    "Redshift",
+    "Fusion Studio"
+  ],
+  "focus": [
+    "3D Asset Creation",
+    "Set Dressing",
+    "Render Management",
+    "VFX Compositing"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "QNV6448e4cc",
+    "aspect": "16x9",
+    "title": "SuperPower 3 — Video Breakdown / Trailer"
+  },
+  "seoDescription": "SuperPower 3 (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist. Stack: Maya, Redshift, Fusion Studio. Focus: 3D Asset Creation, Set Dressing.",
+  "summary": "A 100 second cinematic announcement trailer for a video game title.\nOperating as a versatile 3D Generalist within a Maya, Redshift, and Fusion Studio pipeline, I covered a broad\nspectrum of production steps from asset creation to final pixel integration. My responsibilities included modeling,\ntexturing, environment layout, render setup, and the complete compositing of select shots.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "3D Modeling, Texturing",
+      "body": "I created and refined various hard-surface and environment assets inside Maya,\nestablishing clean topology and production-ready UV layouts."
+    },
+    {
+      "title": "Set Dressing, Scene Layout",
+      "body": "I assembled and dressed digital environments, placing assets to build depth and support the cinematic composition of the shots."
+    },
+    {
+      "title": "Render Pass Setup, Management",
+      "body": "I structured the Redshift render layers, optimized sample settings, and managed the technical AOV breakdown to ensure smooth pipeline delivery."
+    },
+    {
+      "title": "Shot Compositing",
+      "body": "I took full ownership of compositing several select shots inside Fusion Studio, seamlessly blending 3D render passes,\nintegrating atmospheric effects, and delivering finalized images."
+    }
+  ]
+}

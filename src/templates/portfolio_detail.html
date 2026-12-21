@@ -1,0 +1,67 @@
+<div class="container">
+  <div class="px-2 px-xl-5 position-relative">
+    {{BG_IMAGE_HTML}}
+
+    <article class="my-5 py-5 position-relative" style="z-index: 2;">
+      <header class="pb-4 mt-4 mt-lg-0">
+        <nav aria-label="Breadcrumb" class="mb-3 small">
+          <a href="/" class="text-muted text-decoration-none">Home</a>
+          <span class="mx-2 text-muted">/</span>
+          <a href="/portfolio/" class="text-muted text-decoration-none">Portfolio</a>
+          <span class="mx-2 text-muted">/</span>
+          <span class="text-white">{{CARD_TITLE}}</span>
+        </nav>
+        <span class="introduction mb-2 d-block">{{CATEGORY}}{{STUDIO_SUFFIX}}</span>
+        <h1 class="name mb-4 txt-fx slide-up text-uppercase">{{TITLE}}</h1>
+      </header>
+
+      <dl class="project-meta-list" data-reveal>
+        <div>
+          <dt>Client</dt>
+          <dd>{{CLIENT}}</dd>
+        </div>
+        <div>
+          <dt>Date</dt>
+          <dd><time datetime="{{DATE_ISO}}">{{DATE_DISPLAY}}</time></dd>
+        </div>
+        <div>
+          <dt>Project Link</dt>
+          <dd>{{PROJECT_LINK_HTML}}</dd>
+        </div>
+      </dl>
+
+      <section class="pb-4" data-reveal>
+        <h2 class="introduction mb-3 d-block">Project Description</h2>
+        <ul class="list-unstyled mb-4 fs-6 fillingText">
+          <li><strong class="text-white">Role:</strong> {{ROLE}}</li>
+          <li><strong class="text-white">Core Stack:</strong> {{STACK_STR}}</li>
+          <li><strong class="text-white">Main Focus:</strong> {{FOCUS_STR}}</li>
+        </ul>
+        <div class="stack-pills mb-4" aria-label="Technologies used">
+          {{STACK_PILLS}}
+        </div>
+        {{SUMMARY_HTML}}
+      </section>
+
+      {{VIDEO_HTML}}
+
+      <section class="pb-4" data-reveal>
+        <h2 class="introduction mb-3 d-block">My Tasks</h2>
+        {{TASKS_INTRO_HTML}}
+        <ul class="fillingText">
+          {{TASKS_HTML}}
+        </ul>
+      </section>
+
+      {{RELATED_PROJECTS_HTML}}
+
+      <div class="section-divider" data-reveal></div>
+
+      <nav class="view-all-container d-flex justify-content-between align-items-center flex-wrap gap-2" aria-label="Project navigation" data-reveal>
+        {{PREV_LINK}}
+        <a href="/portfolio/" class="btn btn-dark px-4 py-3">View All</a>
+        {{NEXT_LINK}}
+      </nav>
+    </article>
+  </div>
+</div>

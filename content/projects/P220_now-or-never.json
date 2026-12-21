@@ -1,0 +1,41 @@
+{
+  "id": "P220",
+  "order": 220,
+  "slug": "now-or-never",
+  "legacyRedirects": [
+    "portfolio/pages/P220_Now_or_Never.html"
+  ],
+  "title": "Now or Never!",
+  "cardTitle": "Now or Never",
+  "category": "Movie",
+  "client": "Pilvax Film Kft.",
+  "studio": "",
+  "date": "2023-10-01",
+  "projectUrl": "https://www.imdb.com/title/tt19857862/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Now_or_Never_Most_vagy_Soha.webp",
+  "bgImage": "assets/images/backgrounds/M15_BG.webp",
+  "role": "Roto Artist | Contractor",
+  "stack": [
+    "Rotoscope Tools"
+  ],
+  "focus": [
+    "Manual Rotoscoping",
+    "Production Support"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "puD0k6cyLAk",
+    "aspect": "16x9",
+    "title": "Now or Never — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Now or Never (Movie) breakdown by Jákli-Pallai István — Roto Artist | Contractor. Stack: Rotoscope Tools. Focus: Manual Rotoscoping, Production Support.",
+  "summary": "This project was a historical drama feature film.\nI joined the production for a very brief period to assist the VFX team with basic prep work. My contribution was limited to a handful of shots,\nwhere I performed manual rotoscoping to help isolate specific characters or objects for the compositing department.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Production Rotoscoping",
+      "body": "I generated precise, frame-by-frame roto mattes for a small number of assigned shots,\nensuring clean edges for the compositors to use in the final integration."
+    }
+  ]
+}

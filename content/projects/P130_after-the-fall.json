@@ -1,0 +1,57 @@
+{
+  "id": "P130",
+  "order": 130,
+  "slug": "after-the-fall",
+  "legacyRedirects": [
+    "portfolio/pages/P130_After_The_Fall.html"
+  ],
+  "title": "After the Fall",
+  "cardTitle": "After The Fall",
+  "category": "Cinematic",
+  "client": "Vertigo",
+  "studio": "",
+  "date": "2021-01-31",
+  "projectUrl": "https://www.vertigo-games.com/games/after-the-fall/",
+  "projectUrlLabel": "vertigo-games.com",
+  "coverImage": "assets/images/portfolio/After_the_Fall.webp",
+  "bgImage": "assets/images/backgrounds/ATF_BG.webp",
+  "role": "3D & Compositing Generalist | Contractor",
+  "stack": [
+    "Maya",
+    "Redshift",
+    "Fusion Studio"
+  ],
+  "focus": [
+    "Asset Prep and Lookdev",
+    "Render Scene Assembly and Optimization",
+    "Technical Layer Passes",
+    "VFX Compositing"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "jh5EgRzB-84",
+    "aspect": "16x9",
+    "title": "After The Fall — Video Breakdown / Trailer"
+  },
+  "seoDescription": "After The Fall (Cinematic) breakdown by Jákli-Pallai István — 3D & Compositing Generalist | Contractor. Stack: Maya, Redshift, Fusion Studio.",
+  "summary": "This project was a 90-second cinematic announcement trailer for a VR game, produced by a tight-knit team under a relatively short 4-month deadline.\nOperating within an established, native Maya/Redshift pipeline, the project required high efficiency and versatility.\nMy role spanned across the lighting, rendering, and compositing stages: I handled asset preparation and look development,\nassembled and optimized render scenes within Maya, and actively stepped into the post-production phase by compositing several\nselect shots in Fusion Studio to ensure on-time delivery.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Asset Preparation and Lookdev",
+      "body": "I was responsible for ingesting 3D assets into Maya, rebuilding their shader networks,\nand performing look development for Redshift to match the cinematic’s art direction."
+    },
+    {
+      "title": "Scene Assembly and Render Optimization",
+      "body": "I set up and organized the final rendering scenes inside Maya.\nI focused heavily on render optimization, tuning sampling and light settings to maintain high visual\nquality while keeping render times manageable under the tight schedule."
+    },
+    {
+      "title": "Technical Layer Segmentation",
+      "body": "I structured the final render passes and created comprehensive technical utility layers and AOVs, ensuring a\nsmooth and flexible handoff for the compositing workflow."
+    },
+    {
+      "title": "VFX Compositing",
+      "body": "For a selection of shots, I took full ownership of the final compositing inside Fusion Studio.\nI integrated the 3D renders with optical effects, color-matched the passes, and handled the final image adjustments to match the established look of the trailer."
+    }
+  ]
+}

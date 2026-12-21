@@ -1,0 +1,54 @@
+<div class="container">
+  <div class="px-2 px-xl-5 py-4 py-md-5">
+    <header class="mt-5 pt-4 mb-5" data-reveal>
+      <div class="section-header text-start" style="max-width: 740px;">
+        <div class="mb-4">
+          <img src="/{{PROFILE_IMAGE}}" alt="{{AUTHOR_NAME}}" width="{{PROFILE_W}}" height="{{PROFILE_H}}" fetchpriority="high" class="rounded-circle object-fit-cover" style="width: 150px; height: 150px;">
+        </div>
+        <span class="introduction mb-2 d-block">Get in touch</span>
+        <h1 class="name mb-4 txt-fx slide-up text-uppercase lh-1">Contact Me</h1>
+        <p class="fillingText">
+          Feel free to reach out anytime—whether you want to exchange ideas on OpenUSD and NVIDIA Omniverse Digital Twin pipelines, discuss Houdini and Python automation challenges, talk shop about 3D Generalist and Technical Art workflows, or simply connect and say hi.
+        </p>
+      </div>
+    </header>
+
+    <section class="my-4 py-2" data-reveal style="max-width: 740px;">
+      <h2 class="introduction mb-3 d-block">Topics &amp; Professional Networking</h2>
+      <ul class="fillingText contact-topics-list">
+        <li class="fillingText"><strong class="text-white">OpenUSD &amp; Digital Twin Pipelines:</strong> Automated CAD-to-USD conversion, scene standardization, version-controlled asset workflows, and NVIDIA Omniverse simulation readiness.</li>
+        <li class="fillingText"><strong class="text-white">Technical Art &amp; Pipeline Automation:</strong> Houdini (Solaris/Karma), custom HDA architecture, Python/VEX/MEL scripting, and practical AI-assisted pipeline tooling.</li>
+        <li class="fillingText"><strong class="text-white">Community &amp; Knowledge Sharing:</strong> Technical discussions, peer networking, industry meetups, and sharing production-tested lessons across VFX, games, and industrial 3D.</li>
+      </ul>
+    </section>
+
+    <div class="section-divider my-4" data-reveal></div>
+
+    <section id="contact" class="my-4 py-3" data-reveal>
+      <h2 class="visually-hidden">Contact Details</h2>
+      <div class="info-element py-3">
+        <table class="table">
+          <tbody>
+            <tr>
+              <th scope="row">Name</th>
+              <td>{{AUTHOR_NAME}}</td>
+            </tr>
+            <tr>
+              <th scope="row">Current Role</th>
+              <td>Digital Twin — Omniverse / OpenUSD Content Engineer ({{CURRENT_COMPANY}})</td>
+            </tr>
+            <tr>
+              <th scope="row">Residence &amp; Time Zone</th>
+              <td>{{LOCATION}} (CET / UTC+1)</td>
+            </tr>
+            <tr>
+              <th scope="row">E-mail</th>
+              <td><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></td>
+            </tr>
+            {{SOCIAL_TABLE_ROWS}}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</div>

@@ -1,0 +1,41 @@
+{
+  "id": "P230",
+  "order": 230,
+  "slug": "afterburn",
+  "legacyRedirects": [
+    "portfolio/pages/P230_Afterburn.html"
+  ],
+  "title": "Afterburn",
+  "cardTitle": "Afterburn",
+  "category": "Movie",
+  "client": "Original Film",
+  "studio": "",
+  "date": "2025-01-15",
+  "projectUrl": "https://www.imdb.com/title/tt1210027/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Afterburn.webp",
+  "bgImage": "assets/images/backgrounds/AFB_BG.webp",
+  "role": "Matchmove Artist | Contractor",
+  "stack": [
+    "Camera Tracking / Matchmove Tools"
+  ],
+  "focus": [
+    "Camera Tracking",
+    "Production Support"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "M7QhCm98eIQ",
+    "aspect": "16x9",
+    "title": "Afterburn — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Afterburn (Movie) breakdown by Jákli-Pallai István — Matchmove Artist | Contractor. Stack: Camera Tracking / Matchmove Tools.",
+  "summary": "This project was a sci-fi action feature film based on the comic book series.\nI joined the production briefly between two larger projects to provide short-term assistance for the VFX team.\nMy contribution was focused entirely on core production tasks, specifically performing solid camera tracking for a\nsmall selection of shots to support the downstream layout and compositing departments.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Camera Tracking and Plate Ingest",
+      "body": "I performed precise camera tracking and matchmove operations on a handful of assigned shots.\nMy focus was on ensuring that the virtual cameras were perfectly locked to the live-action footage,\nproviding a stable foundation for the environment team."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "P180",
+  "order": 180,
+  "slug": "bones-airplane-mode",
+  "legacyRedirects": [
+    "portfolio/pages/P180_BONES.html"
+  ],
+  "title": "BONES - Airplane Mode | Music Video",
+  "cardTitle": "BONES - Airplane Mode",
+  "category": "Music Video",
+  "client": "TeamSESH",
+  "studio": "Ionart Studios",
+  "date": "2023-03-30",
+  "projectUrl": "https://www.youtube.com/watch?v=_Ni9BLSY4zY",
+  "projectUrlLabel": "youtube.com",
+  "coverImage": "assets/images/portfolio/BONES_AirplaneMode.webp",
+  "bgImage": "assets/images/backgrounds/BONES_BG.webp",
+  "role": "VFX / Compositing Generalist",
+  "stack": [
+    "Nuke",
+    "Houdini",
+    "ACES Color Management",
+    "Review Pipeline"
+  ],
+  "focus": [
+    "Input/Output Color Pipeline",
+    "VFX",
+    "3D Compositing",
+    "Asset Preparation and Rendering"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "_Ni9BLSY4zY",
+    "aspect": "21x9",
+    "title": "BONES - Airplane Mode — Video Breakdown / Trailer"
+  },
+  "seoDescription": "BONES - Airplane Mode (Music Video) breakdown by Jákli-Pallai István — VFX / Compositing Generalist. Stack: Nuke, Houdini, ACES Color Management.",
+  "summary": "This project was an underground rap music video requiring stylized VFX and select 3D element integration.\nMy primary objective was to handle the technical data preparation and execute the compositing for the visual effects shots.\nI established a strict color-managed workflow using ACES to ensure that the final VFX deliveries matched the original\ncamera source formats with 100% precision, preventing any data loss before the final color grading phase.\nI also managed 3D asset preparation, rendering, and the internal review pipeline.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Color Management",
+      "body": "I managed the technical ingest and export pipeline, converting the raw music video footage into an ACES workspace for compositing.\nAfter completing the VFX work, I handled the inverse transformation to ensure the final delivery exactly matched the client's original\nformat and pixel specifications."
+    },
+    {
+      "title": "3D Compositing",
+      "body": "I executed the compositing and seamless integration of various VFX and 3D elements into the live-action plates inside Nuke."
+    },
+    {
+      "title": "Asset Prep, Rendering",
+      "body": "I prepared the required 3D assets and set up the lighting and rendering for the stylized sequences inside Houdini.\nI generated clean render passes optimized for fast and flexible compositing."
+    },
+    {
+      "title": "Review Media Management",
+      "body": "I supervised the generation and distribution of all intermediate review versions,\nensuring the creative team could easily track progress with accurate color representations during feedback cycles."
+    }
+  ]
+}

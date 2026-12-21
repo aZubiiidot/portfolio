@@ -1,0 +1,44 @@
+{
+  "id": "P070",
+  "order": 70,
+  "slug": "bullets-tvs",
+  "legacyRedirects": [
+    "portfolio/pages/P070_Bullets_TVS.html"
+  ],
+  "title": "Bullets - TV Series",
+  "cardTitle": "Bullets TVS",
+  "category": "TV Series",
+  "client": "Unnamed",
+  "studio": "Ionart Studios",
+  "date": "2018-08-05",
+  "projectUrl": "https://www.imdb.com/title/tt7867522/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Bullets_TVS.webp",
+  "bgImage": "assets/images/backgrounds/BULLETS_BG.webp",
+  "role": "3D Generalist / Tech Anim Assistant",
+  "stack": [
+    "Maya"
+  ],
+  "focus": [
+    "Basic Cloth Simulation"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "kq4vtZs8xu8",
+    "aspect": "16x9",
+    "title": "Bullets TVS — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Bullets TVS (TV Series) breakdown by Jákli-Pallai István — 3D Generalist / Tech Anim Assistant. Stack: Maya. Focus: Basic Cloth Simulation.",
+  "summary": "My role focused on providing general production support, which included setting up and running basic, non-character cloth and fabric simulations for a select number of shots.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Cloth Simulation",
+      "body": "I set up and executed basic cloth simulations inside Maya, ensuring realistic secondary motion that reacted correctly to the scene's physics."
+    },
+    {
+      "title": "Scene Support",
+      "body": "I assisted with general 3D layout tasks, ensuring assets and simulated elements were correctly integrated and ready for the next stages of the production pipeline."
+    }
+  ]
+}

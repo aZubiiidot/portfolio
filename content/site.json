@@ -1,0 +1,262 @@
+{
+  "siteUrl": "https://azubiii.me",
+  "lastUpdated": "2026-12-21",
+  "language": "en",
+  "brand": "aZubiii.",
+  "author": {
+    "name": "Jákli-Pallai István",
+    "alternateName": "aZubiii",
+    "alternateNames": [
+      "aZubiii",
+      "István Jákli-Pallai",
+      "Istvan Jakli-Pallai",
+      "Jakli-Pallai Istvan"
+    ],
+    "jobTitle": "Omniverse / OpenUSD Content Engineer · 3D Generalist",
+    "sidebarRole": "OPENUSD / DIGITAL TWIN · 3D GENERALIST",
+    "schemaJobTitle": "Digital Twin — Omniverse / OpenUSD Content Engineer, 3D Generalist & Technical Artist",
+    "currentCompany": "Accenture",
+    "bio": "We'll cross that bridge when we get there.",
+    "location": "Dunaújváros, Hungary",
+    "locality": "Dunaújváros",
+    "countryName": "Hungary",
+    "countryCode": "HU",
+    "email": "Istvan.dot@gmail.com",
+    "profileImage": "assets/images/profile.webp",
+    "heroProfileBg": "assets/images/profilfekete.webp",
+    "ogDefaultImage": "assets/images/og-default.jpg",
+    "resumePdf": "assets/Jakli-Pallai_Istvan_Resume_2026.pdf"
+  },
+  "seo": {
+    "homeTitle": "Jákli-Pallai István | OpenUSD, Omniverse & 3D Generalist",
+    "homeDescription": "Digital Twin & Omniverse/OpenUSD Content Engineer at Accenture, Senior 3D Generalist & Technical Artist. Automated CAD-to-USD pipelines, Houdini, Python & AI.",
+    "portfolioTitle": "Portfolio — OpenUSD, 3D Generalist & VFX | Jákli-Pallai István",
+    "portfolioDescription": "30+ cinematics, films, TV series & VFX productions featuring OpenUSD, Houdini Solaris/Karma pipelines, 3D generalist craft, custom HDAs & Python automation.",
+    "blogTitle": "Technical Art, OpenUSD & Shader Blog | Jákli-Pallai István",
+    "blogDescription": "Technical breakdowns, R&D notes and experiments on OpenUSD, Digital Twin pipelines, Houdini, Python automation, AI-assisted workflows and Unity URP shaders.",
+    "contactTitle": "Contact | Jákli-Pallai István — OpenUSD & Technical Artist",
+    "contactDescription": "Connect with Jákli-Pallai István for OpenUSD, NVIDIA Omniverse Digital Twin pipelines, 3D Generalist & Technical Art discussions and networking."
+  },
+  "nav": [
+    { "id": "home", "label": "Home", "url": "/" },
+    { "id": "blog", "label": "Blog", "url": "/blog/" },
+    { "id": "portfolio", "label": "Portfolio", "url": "/portfolio/" },
+    { "id": "contact", "label": "Contact me", "url": "/contact/" }
+  ],
+  "social": [
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "label": "LinkedIn — /in/azubiii",
+      "url": "https://www.linkedin.com/in/azubiii/",
+      "icon": "linkedin"
+    },
+    {
+      "id": "imdb",
+      "name": "IMDb",
+      "label": "IMDb — Film & TV Credits",
+      "url": "https://www.imdb.com/name/nm9901966/",
+      "icon": "imdb"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "label": "Instagram — @azubiii",
+      "url": "https://www.instagram.com/azubiii/",
+      "icon": "instagram"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "label": "Facebook — aZubiii",
+      "url": "https://www.facebook.com/aZubiii",
+      "icon": "facebook"
+    }
+  ],
+  "hero": {
+    "introBgImages": [
+      { "src": "assets/images/profilfekete.webp", "alt": "Portrait of Jákli-Pallai István" },
+      { "src": "assets/images/leather2.webp", "alt": "Scanned leather PBR material texture" },
+      { "src": "assets/images/dataBG.webp", "alt": "Abstract procedural data visualization" },
+      { "src": "assets/images/contact.webp", "alt": "Studio workstation aesthetic background" }
+    ],
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Digital Twin & OpenUSD",
+        "text": "Automated, version-controlled CAD and engineering data pipelines converting complex models into OpenUSD for NVIDIA Omniverse manufacturing simulations."
+      },
+      {
+        "number": "02",
+        "title": "Pipeline & Tool Engineering",
+        "text": "Scalable Python, VEX, and MEL automation, Houdini HDAs, and AI-assisted workflows that remove manual friction from ingest to delivery."
+      },
+      {
+        "number": "03",
+        "title": "3D Generalist & Production Craft",
+        "text": "Over 8 years of shipped VFX, film, and game cinematics—bringing battle-tested studio rigor to industrial 3D and real-time engines."
+      }
+    ],
+    "experienceSlide": [
+      {
+        "role": "Digital Twin — Omniverse / OpenUSD Content Engineer",
+        "company": "Accenture — Full-time (Oct 2026 - Present)",
+        "bullets": [
+          "Building automated, version-controlled pipelines that convert raw engineering files, building infrastructure models, and CAD datasets into OpenUSD for NVIDIA Omniverse manufacturing simulations, powered by Python and AI-assisted tooling."
+        ]
+      },
+      {
+        "role": "Senior 3D Generalist, Tool Technical Artist & Pipeline Management",
+        "company": "Ionart Studio — Full-time (2018 - Sep 2026)",
+        "bullets": [
+          "8 years across 30+ cinematics, films, and TV series—leading Houdini Solaris/Karma USD workflows, custom HDA development, Python/VEX/MEL automation, and render pipeline stability."
+        ]
+      },
+      {
+        "role": "Lead Technical / Tool Artist",
+        "company": "Beam.Space — Contractor / Startup (2019 - 2022)",
+        "bullets": [
+          "Co-developed an automated photogrammetry scanning and PBR material ingestion pipeline using Python, MEL, Batch, and Substance Designer."
+        ]
+      }
+    ],
+    "expertiseSlide": [
+      {
+        "title": "Digital Twin & OpenUSD Pipelines",
+        "bullets": [
+          "Automated, version-controlled CAD & engineering data conversion to OpenUSD",
+          "NVIDIA Omniverse preparation for manufacturing simulations"
+        ]
+      },
+      {
+        "title": "Pipeline Automation & AI-Assisted Engineering",
+        "bullets": [
+          "Python, VEX & MEL tooling and custom Houdini HDAs",
+          "Practical AI-assisted scripting, validation, and rapid workflow acceleration"
+        ]
+      },
+      {
+        "title": "3D Generalist Craft & Cross-DCC Data",
+        "bullets": [
+          "Scene assembly, render & Solaris/Karma troubleshooting",
+          "ACES color consistency and clean asset/shot data flow across DCCs"
+        ]
+      }
+    ],
+    "whyMeParagraphs": [
+      "Let’s be honest: no artist or engineer wants to spend hours manually converting CAD files, fixing broken hierarchies, managing color spaces, or nursing fragile export cycles.",
+      "I focus on removing that friction through version-controlled OpenUSD pipelines, smart Python scripting, procedural Houdini workflows, and practical AI-assisted automation.",
+      "Whether preparing massive industrial datasets for NVIDIA Omniverse simulations or streamlining a VFX studio pipeline, my goal is the same: give teams back their most valuable asset—time.",
+      "I make sure the technical engine runs reliably in the background, so production and engineering teams can move forward with confidence."
+    ]
+  },
+  "skills": {
+    "software": [
+      { "name": "NVIDIA Omniverse", "icon": "assets/icons/omniverse.svg", "alt": "NVIDIA Omniverse" },
+      { "name": "Houdini", "icon": "assets/icons/houdini.svg", "alt": "Houdini" },
+      { "name": "Karma", "icon": "assets/icons/Karma.svg", "alt": "Karma Renderer" },
+      { "name": "Redshift", "icon": "assets/icons/Redshift.svg", "alt": "Redshift Renderer" },
+      { "name": "Maya", "icon": "assets/icons/maya.webp", "alt": "Autodesk Maya" },
+      { "name": "Arnold", "icon": "assets/icons/Arnold.svg", "alt": "Arnold Renderer" },
+      { "name": "Blender", "icon": "assets/icons/blender.webp", "alt": "Blender" },
+      { "name": "Substance Designer", "icon": "assets/icons/substance-designer.webp", "alt": "Substance 3D Designer" },
+      { "name": "Substance Painter", "icon": "assets/icons/substance-painter.webp", "alt": "Substance 3D Painter" },
+      { "name": "Quixel Suite", "icon": "assets/icons/quixel.webp", "alt": "Quixel Suite" },
+      { "name": "Nuke", "icon": "assets/icons/nuke.webp", "alt": "Foundry Nuke" },
+      { "name": "Fusion", "icon": "assets/icons/fusion.webp", "alt": "Blackmagic Fusion Studio" },
+      { "name": "DaVinci Resolve", "icon": "assets/icons/davinci.webp", "alt": "DaVinci Resolve" },
+      { "name": "Unity", "icon": "assets/icons/unity.webp", "alt": "Unity Engine" },
+      { "name": "Unreal Engine", "icon": "assets/icons/unreal.webp", "alt": "Unreal Engine" }
+    ],
+    "languages": [
+      { "name": "OpenUSD", "icon": "assets/icons/USD.svg", "alt": "OpenUSD (Universal Scene Description)" },
+      { "name": "Python", "icon": "assets/icons/python.webp", "alt": "Python" },
+      { "name": "VEX", "badge": "VEX", "alt": "Houdini VEX" },
+      { "name": "MEL", "badge": "MEL", "alt": "Maya Embedded Language (MEL)" },
+      { "name": "C#", "icon": "assets/icons/csharp.webp", "alt": "C#" },
+      { "name": "ACES", "icon": "assets/icons/ACES.svg", "alt": "ACES Color Management" }
+    ]
+  },
+  "showreels": [
+    {
+      "id": "1201768572",
+      "year": "2026",
+      "title": "Showreel 2026 — Technical Art, USD Pipelines & VFX",
+      "aspectRatio": "42.1875%",
+      "aspectCss": "2.37 / 1",
+      "embedUrl": "https://player.vimeo.com/video/1201768572?autoplay=1&badge=0&autopause=0&player_id=0&app_id=58479",
+      "posterImage": "assets/images/vimeo/1201768572.webp"
+    },
+    {
+      "id": "1201764407",
+      "year": "2023",
+      "title": "Showreel 2023 — 3D Generalist & Houdini Systems",
+      "aspectRatio": "41.7708%",
+      "aspectCss": "2.39 / 1",
+      "embedUrl": "https://player.vimeo.com/video/1201764407?autoplay=1&badge=0&autopause=0&player_id=0&app_id=58479",
+      "posterImage": "assets/images/vimeo/1201764407.webp"
+    }
+  ],
+  "about": {
+    "headline": "Practical. Systematic. Focused.",
+    "text": "My path into Technical Art and OpenUSD Pipeline Engineering started directly on the production floor. Over 8 years as a 3D Generalist and Tool Artist in VFX and game cinematics, I naturally stepped into the role of identifying repetitive bottlenecks and building reliable tools to eliminate them—nothing beats watching a half-day manual task drop to a single automated step.\nToday, as a Digital Twin — Omniverse / OpenUSD Content Engineer at Accenture, I apply that same battle-tested pipeline discipline to industrial scale: converting raw engineering files, building infrastructure models, and diverse CAD formats into version-controlled OpenUSD datasets ready for manufacturing simulations in NVIDIA Omniverse. By combining OpenUSD, Python, Houdini, and practical AI-assisted workflows, I bridge complex 3D content with clean, maintainable engineering systems.",
+    "education": [
+      {
+        "period": "2016 - 2017",
+        "school": "Mesharray Digital Media School",
+        "detail": "Maya 3D Generalist"
+      },
+      {
+        "period": "2012",
+        "school": "Rudas Közgazdasági Szakközépiskola",
+        "detail": "High School Graduation & Certificate in Programming"
+      }
+    ],
+    "experiences": [
+      {
+        "period": "Oct 2026 - Present",
+        "title": "Accenture — Digital Twin / Omniverse & OpenUSD Content Engineer",
+        "bullets": [
+          "Designing and operating automated, version-controlled pipelines for batch-converting raw engineering files, building infrastructure models, and multi-format CAD datasets into clean OpenUSD structures.",
+          "Preparing scalable Digital Twin 3D content and scene assemblies tailored for manufacturing simulations inside NVIDIA Omniverse.",
+          "Developing Python-based automation, validation, and data-processing utilities while leveraging practical AI-assisted engineering workflows to accelerate tool delivery and maintain pipeline reliability."
+        ]
+      },
+      {
+        "period": "2018 - Sep 2026",
+        "title": "Ionart Studio — Senior 3D Generalist / Tool Technical Artist / Pipeline Management",
+        "bullets": [
+          "Spearheaded the development of Houdini-based procedural systems and custom Houdini Digital Assets (HDAs) tailored for complex environment, FX and Rendering pipelines.",
+          "Engineered studio-wide automation tools using Python, VEX, Batch and MEL to streamline data transfer between Houdini, Maya, Blender, Nuke, Fusion and DaVinci Resolve.",
+          "Acted as the primary technical problem solver for the production team, resolving pipeline bottlenecks, render errors, and complex scene assembly issues.",
+          "Maintained an agile, pragmatic approach to workflow optimization, consistently turning unexpected technical limitations into production efficiencies."
+        ]
+      },
+      {
+        "period": "2019 - 2022",
+        "title": "Beam.Space — Lead Technical / Tool Artist (Material Pipeline)",
+        "bullets": [
+          "Designed and co-developed an automated photogrammetry and scanning pipeline for high-fidelity physical assets (fabrics, leather, and organic textures).",
+          "Authored custom MEL, Batch and Python tools and plugins for Substance Designer to automate maps processing, tiling, and PBR material generation, scene assembly, and rendering, drastically reducing manual artist intervention.",
+          "Optimized data ingestion and processing workflows, ensuring seamless transitions from raw scanned data to engine-ready production assets."
+        ]
+      }
+    ],
+    "interests": [
+      {
+        "title": "Tech Exploration & Upskilling",
+        "text": "I am driven by a constant curiosity for how emerging standards reshape large-scale 3D engineering. Beyond my day-to-day OpenUSD and NVIDIA Omniverse Digital Twin work, I actively push deeper into AI-assisted software engineering, automated validation architectures, and scalable CAD-to-USD workflows—combining pragmatic scripting with modern AI tooling to solve complex pipeline problems faster and more reliably."
+      },
+      {
+        "title": "Expanding the Toolkit: Unity & Interactive Design",
+        "text": "Beyond traditional film and VFX workflows, I am actively diving into the world of real-time development.\nMy current focus is mastering Unity as a Technical Artist and Designer—experimenting with custom shaders, creating dynamic effects via VFX Graph, and building interactive gameplay mechanics using both C# and Visual Scripting.\nFor me, bridging the gap between standalone assets and interactive logic is where the real fun begins."
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 Jákli-Pallai István (aZubiii.)",
+    "creditText": "Base layout adapted from",
+    "creditLinkText": "TemplatesJungle",
+    "creditUrl": "https://templatesjungle.com/"
+  }
+}

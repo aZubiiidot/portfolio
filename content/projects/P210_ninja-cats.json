@@ -1,0 +1,59 @@
+{
+  "id": "P210",
+  "order": 210,
+  "slug": "ninja-cats",
+  "legacyRedirects": [
+    "portfolio/pages/P210_Ninja_Cats.html"
+  ],
+  "title": "Ninja Cats",
+  "cardTitle": "Ninja Cats",
+  "category": "Inhouse",
+  "client": "Ionart Studios",
+  "studio": "Ionart Studios",
+  "date": "2024-04-20",
+  "projectUrl": "https://ionartstudios.com",
+  "projectUrlLabel": "ionartstudios.com",
+  "coverImage": "assets/images/portfolio/Ninja_Cats.webp",
+  "bgImage": "assets/images/backgrounds/NC_BG.webp",
+  "role": "Unreal Engine Generalist / Pipeline TD",
+  "stack": [
+    "Unreal Engine",
+    "Maya",
+    "Version Control (Perforce)",
+    "Stylized Shading",
+    "Rendering and AOVs"
+  ],
+  "focus": [
+    "Stylized Shader R&D",
+    "Real-Time Environment Assembly",
+    "Version Control Administration",
+    "Render Output and Color Management"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "CF_R_YjZGZw",
+    "aspect": "16x9",
+    "title": "Ninja Cats — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Ninja Cats (Inhouse) breakdown by Jákli-Pallai István — Unreal Engine Generalist / Pipeline TD. Stack: Unreal Engine, Maya, Version Control (Perforce).",
+  "summary": "This project was an in-house animated series pilot and technology demonstration designed to integrate real-time rendering capabilities into the studio's production pipeline.\nMy primary role was to bridge the gap between traditional 3D animation and Unreal Engine.\nI developed custom stylized shaders based on original concept art, assembled the entire 3D environment using layout animations imported from Maya,\nand established the technical rendering pipeline.\nAdditionally, I deployed and managed the version control system to enable multiple artists to collaborate simultaneously within the Unreal project.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Stylized Shader R&D",
+      "body": "I made and finetuned real-time, non-photorealistic shaders inside Unreal Engine to accurately replicate the artistic look and feel of the original 2D concept drawings."
+    },
+    {
+      "title": "Environment Assembly",
+      "body": "Using the primary layout and animation data exported from Maya, I reconstructed, dressed, and optimized the entire production environment directly\ninside Unreal Engine, ensuring seamless continuity between the external animation pipeline and the real-time engine."
+    },
+    {
+      "title": "Version Control Deployment and Management",
+      "body": "To facilitate collaborative workflow, I set up and maintained a version control system for the project.\nThis allowed multiple artists to work concurrently within the same Unreal project without file conflicts or data loss."
+    },
+    {
+      "title": "Color-Managed Rendering and Custom AOVs",
+      "body": "I structured the final render settings using Unreal's Movie Render Queue.\nI ensured strict color management and exported custom utility passes and AOVs, providing the post-production and grading\nteams with the necessary control for final adjustments."
+    }
+  ]
+}

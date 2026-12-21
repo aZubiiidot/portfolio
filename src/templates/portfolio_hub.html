@@ -1,0 +1,39 @@
+<div class="container">
+  <div class="px-2 px-md-5 py-4 py-md-5">
+    <header class="mt-5 pt-4 mb-4" data-reveal>
+      <nav aria-label="Breadcrumb" class="mb-3 small">
+        <a href="/" class="text-muted text-decoration-none">Home</a>
+        <span class="mx-2 text-muted">/</span>
+        <a href="/portfolio/" class="text-muted text-decoration-none">Portfolio</a>
+        <span class="mx-2 text-muted">/</span>
+        <span class="text-white">{{HUB_SHORT_TITLE}}</span>
+      </nav>
+      <div class="section-header">
+        <span class="introduction mb-3 d-block">Curated Collection</span>
+        <h1 class="name mb-4 txt-fx slide-up text-uppercase">{{HUB_TITLE}}</h1>
+      </div>
+      <p class="fillingText mb-4" style="font-size: 1.05rem;">
+        {{HUB_INTRO}}
+      </p>
+    </header>
+
+    <nav class="portfolio-hub-links mb-4" aria-label="Other portfolio collections">
+      <a href="/portfolio/" class="portfolio-hub-pill">All Projects ({{ALL_COUNT}})</a>
+      {{HUB_LINKS}}
+    </nav>
+
+    <p class="text-muted small mb-4">{{HUB_COUNT}} featured projects</p>
+
+    <div class="row row-cols-2 row-cols-lg-3 g-4">
+      {{PORTFOLIO_CARDS}}
+    </div>
+
+    <section id="contact" class="pt-5 mt-5">
+      <div class="container">
+        <a href="/contact/" class="contact-link d-inline-block">
+          <h2 class="name mb-4 text-uppercase" style="font-size: 3rem;">Contact Me</h2>
+        </a>
+      </div>
+    </section>
+  </div>
+</div>

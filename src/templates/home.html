@@ -1,0 +1,196 @@
+<div class="hero-stage position-relative">
+  <div class="swiper image-slider slide-clip hero-bg-layer" aria-hidden="true">
+    <div class="swiper-wrapper">
+      {{HERO_BG_SLIDES}}
+    </div>
+  </div>
+
+  <div class="row position-relative" style="z-index: 2;">
+    <div id="intro" class="col-xl-8 position-relative d-flex flex-column align-items-center justify-content-between">
+      <div class="hero-intro-wrap pt-4 pt-lg-5 px-4 px-lg-5 w-100 mt-5 position-relative" style="z-index: 2;">
+        <div class="swiper banner-slider slide-in mt-5 mt-lg-0">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="banner-content d-flex flex-column">
+                <span class="introduction mb-4 d-block">INTRODUCTION</span>
+                <h1 class="name mb-4" style="font-size: 2.0rem;">
+                  <span class="txt-fx slide-up d-block">{{AUTHOR_NAME}}</span>
+                  <span class="hero-role-subtitle d-block mt-2">Digital Twin — Omniverse / OpenUSD Content Engineer · 3D Generalist &amp; Technical Artist</span>
+                </h1>
+                <p class="description mb-3">
+                  I am a Digital Twin — Omniverse / OpenUSD Content Engineer at Accenture,
+                  specializing in automated, scalable, and version-controlled conversion of raw engineering data,
+                  building infrastructure models, and diverse CAD formats into OpenUSD for manufacturing simulations in NVIDIA Omniverse.
+                </p>
+                <p class="description mb-3">
+                  Building on over 8 years of production experience as a Senior 3D Generalist, Technical Artist, and Pipeline TD
+                  across 30+ shipped VFX, film, and game cinematic productions, I engineer resilient pipelines using OpenUSD, Houdini (Solaris/Karma), Python, VEX, and MEL.
+                </p>
+                <p class="description mb-4">
+                  As a pragmatic, autonomous problem solver, I pair deep pipeline architecture with practical AI-assisted engineering
+                  to accelerate tooling, automation, and cross-DCC data workflows without sacrificing reliability.
+                </p>
+                <div class="d-flex flex-wrap align-items-center gap-4 mb-2">
+                  <a href="/contact/" class="cta-link d-inline-block">Let's Talk.</a>
+                  <a href="/{{RESUME_PDF}}" class="cta-link d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+                    {{ICON_DOWNLOAD}}Download Resume
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="banner-content d-flex flex-column">
+                <span class="introduction mb-3 d-block">EXPERIENCE</span>
+                {{HERO_EXPERIENCE_SLIDE}}
+                <a href="/portfolio/" class="cta-link d-inline-block mt-1 mb-2">View all Works.</a>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="banner-content d-flex flex-column">
+                <span class="introduction mb-4 d-block">EXPERTISE</span>
+                {{HERO_EXPERTISE_SLIDE}}
+                <a href="/contact/" class="cta-link d-inline-block mb-2">Let's Talk.</a>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="banner-content d-flex flex-column">
+                <span class="introduction mb-3 d-block">WHY ME?</span>
+                <span class="introduction mb-1 d-block">Zero Friction</span>
+                <h2 class="name mb-4 txt-fx slide-up" style="font-size: 2.0rem;">Efficiency by Design</h2>
+                {{HERO_WHY_ME}}
+                <a href="#about-me" class="cta-link d-inline-block mb-2">About me.</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="section-nav swiper banner-nav-slider pt-1 px-4 px-lg-5 w-100" aria-label="Introduction slides">
+        <ul class="swiper-wrapper">
+          <li class="swiper-slide"><span>01</span> INTRO</li>
+          <li class="swiper-slide"><span>02</span> EXPERIENCE</li>
+          <li class="swiper-slide"><span>03</span> EXPERTISE</li>
+          <li class="swiper-slide"><span>04</span> WHY ME?</li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="col-xl-4">
+      <div class="p-4 p-xl-5 mt-xl-5">
+        <div class="section-divider d-xl-none mt-2 mb-4" aria-hidden="true"></div>
+        <h2 class="visually-hidden">Core Disciplines</h2>
+        <div class="row g-4 g-xl-0">
+          {{PILLARS}}
+        </div>
+
+        <div class="d-lg-none mt-4">
+          <div class="section-divider mb-4" aria-hidden="true"></div>
+          <p class="job-title mb-2">{{SIDEBAR_ROLE}}</p>
+          <p class="location mb-3">DUNAÚJVÁROS, HUNGARY</p>
+          <div class="d-flex gap-3">
+            {{SOCIAL_LINKS}}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="skills" class="px-4 px-lg-5 my-5 py-4 position-relative" style="z-index: 2;">
+    <div class="skills-container">
+      <div data-reveal>
+        <span class="introduction mb-2 d-block">SKILLS</span>
+        <h2 class="visually-hidden">Skills</h2>
+      </div>
+
+      <h3 class="skills-category-title" data-reveal>Software</h3>
+      <div class="skills-grid" data-reveal data-reveal-delay="80">
+        {{SKILLS_SOFTWARE}}
+      </div>
+
+      <h3 class="skills-category-title" data-reveal>Languages, Scripting &amp; Standards</h3>
+      <div class="skills-grid" data-reveal data-reveal-delay="80">
+        {{SKILLS_LANGUAGES}}
+      </div>
+    </div>
+  </section>
+</div>
+
+<section id="portfolio" class="px-4 px-lg-5 my-5 py-4">
+  <div class="section-header mb-4" data-reveal>
+    <span class="introduction mb-2 d-block">Some of my recent works</span>
+    <h2 class="section-title mb-1 text-uppercase">Portfolio</h2>
+  </div>
+
+  <div class="section-divider" data-reveal></div>
+
+  <div class="swiper portfolio-Swiper py-4" data-reveal data-reveal-delay="80">
+    <div class="swiper-wrapper" id="dynamic-portfolio-wrapper">
+      {{PORTFOLIO_SLIDES}}
+    </div>
+    <div class="swiper-pagination mt-4 position-relative"></div>
+  </div>
+
+  <div class="view-all-container mt-3" data-reveal>
+    <a href="/portfolio/" class="btn btn-dark px-5 py-4">View All ({{PROJECT_COUNT}})</a>
+  </div>
+
+  <div class="section-divider my-5" data-reveal></div>
+
+  <h2 class="section-title mb-4 text-uppercase" data-reveal>Showreel</h2>
+  {{SHOWREELS}}
+</section>
+
+<section id="recent-blog" class="px-4 px-lg-5 my-5 py-4">
+  <div data-reveal>
+    <span class="introduction mb-2 d-block">Writing &amp; Insights</span>
+    <h2 class="section-title mb-4 text-uppercase">Recent Posts</h2>
+  </div>
+
+  <div class="section-divider" data-reveal></div>
+
+  <div id="recent-blog-wrapper" class="w-100 mt-4">
+    {{RECENT_POSTS}}
+  </div>
+
+  <div class="view-all-container mt-4" data-reveal>
+    <a href="/blog/" class="btn btn-dark px-5 py-4">Go to Blog</a>
+  </div>
+</section>
+
+<section id="experience" class="px-4 px-lg-5 my-5 py-4">
+  <div id="about-me" class="mb-4" data-reveal>
+    <span class="introduction mb-2 d-block">About</span>
+    <h2 class="name mb-4 txt-fx slide-up text-uppercase">{{ABOUT_HEADLINE}}</h2>
+    {{ABOUT_PARAGRAPHS}}
+  </div>
+</section>
+
+<section id="about" class="px-4 px-lg-5 my-5 py-4">
+  <span class="introduction mb-2 d-block" data-reveal>BIODATA</span>
+
+  <div class="pb-5">
+    <h2 class="name mb-4 txt-fx slide-up text-uppercase" data-reveal>Education</h2>
+    {{EDUCATION}}
+  </div>
+
+  <div class="pb-5">
+    <h2 class="name mb-4 txt-fx slide-up text-uppercase" data-reveal>Experiences</h2>
+    {{EXPERIENCES}}
+  </div>
+
+  <div class="pb-4">
+    <h2 class="name mb-4 txt-fx slide-up text-uppercase" data-reveal>Interests</h2>
+    {{INTERESTS}}
+  </div>
+</section>
+
+<section id="contact" class="px-4 px-lg-5 my-5 py-4" data-reveal>
+  <div class="container">
+    <a href="/contact/" class="contact-link d-inline-block">
+      <h2 class="name mb-4 text-uppercase" style="font-size: 3rem;">Contact Me</h2>
+    </a>
+  </div>
+</section>

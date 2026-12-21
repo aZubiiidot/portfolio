@@ -1,0 +1,52 @@
+{
+  "id": "P250",
+  "order": 250,
+  "slug": "semmelweis",
+  "legacyRedirects": [
+    "portfolio/pages/P250_Semmelweis.html"
+  ],
+  "title": "SEMMELWEIS",
+  "cardTitle": "Semmelweis",
+  "category": "Movie",
+  "client": "InterCom",
+  "studio": "Ionart Studios",
+  "date": "2023-10-13",
+  "projectUrl": "https://www.imdb.com/title/tt20672356/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Semmelweis.webp",
+  "bgImage": "assets/images/backgrounds/SEM_BG.webp",
+  "role": "3D Generalist",
+  "stack": [
+    "Houdini (Solaris/Karma)",
+    "Camera Tracking / Rendering / Matchmove Tools",
+    "Utility AOVs"
+  ],
+  "focus": [
+    "Camera Tracking",
+    "Production Set Extensions & Replacements",
+    "Technical Render Layer Setup"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "Dlgcc2bhj2o",
+    "aspect": "16x9",
+    "title": "Semmelweis — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Semmelweis (Movie) breakdown by Jákli-Pallai István — 3D Generalist. Stack: Houdini (Solaris/Karma), Camera Tracking / Rendering / Matchmove Tools.",
+  "summary": "This project was a feature-length biographical historical drama film.\nMy role focused on executing core production tasks for a handful of shots that required seamless, realistic background modifications.\nThe work primarily consisted of solid camera tracking, aligning 3D elements perfectly to the live-action plates,\nand performing essential set extensions or object replacements.\nThe main goal was delivering rock-solid technical foundations and optimized render layers to ensure the compositing\nteam could achieve the highest possible final image quality without technical bottlenecks.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Camera Tracking, Plate Alignment",
+      "body": "I performed precise camera tracking and matchmove operations for the assigned shots.\nI ensured that all virtual cameras and 3D elements locked perfectly to the live-action footage,\neliminating any sliding or alignment errors before the assets went to rendering."
+    },
+    {
+      "title": "Set Extensions and Element Replacement",
+      "body": "I assisted in clean-up and environment modification tasks, placing digital environment extensions and replacing specific\nbackground elements within the scenes according to the project's historical requirements."
+    },
+    {
+      "title": "Technical Render Layers and AOVs",
+      "body": "I set up the shading, basic lighting, and rendering for the 3D elements inside Solaris/Karma.\nMy focus was on breaking down the scenes into clean, optimized utility layers and custom AOVs\nto give the compositing artists maximum control over the final integration."
+    }
+  ]
+}

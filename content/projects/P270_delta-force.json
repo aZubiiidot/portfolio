@@ -1,0 +1,63 @@
+{
+  "id": "P270",
+  "order": 270,
+  "slug": "delta-force",
+  "legacyRedirects": [
+    "portfolio/pages/P270_Delta_Force.html"
+  ],
+  "title": "DELTA FORCE",
+  "cardTitle": "Delta Force",
+  "category": "Cinematic",
+  "client": "Team Jade",
+  "studio": "",
+  "date": "2024-07-30",
+  "projectUrl": "https://www.playdeltaforce.com",
+  "projectUrlLabel": "playdeltaforce.com",
+  "coverImage": "assets/images/portfolio/Delta_Force.webp",
+  "bgImage": "assets/images/backgrounds/DFT_BG.webp",
+  "role": "Technical Artist / Pipeline TD | Contractor",
+  "stack": [
+    "Houdini (Solaris/Karma)",
+    "Unreal Engine",
+    "USD",
+    "Custom Data Parsing",
+    "Render Management & AOVs"
+  ],
+  "focus": [
+    "Mass Environment Porting (UE to USD)",
+    "Large-Scale Instancing Optimization",
+    "Set Dressing & Lookdev",
+    "Render Pipeline Optimization"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "D9e3jYMXVRg",
+    "aspect": "16x9",
+    "title": "Delta Force — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Delta Force (Cinematic) breakdown by Jákli-Pallai István — Technical Artist / Pipeline TD | Contractor. Stack: Houdini (Solaris/Karma), Unreal Engine, USD.",
+  "summary": "This project involved delivering a high-end, nearly 2-minute game cinematic for a tactical shooter within a tight 3-4 month window.\nThe primary challenge was reconstructing a massive, highly detailed native Unreal Engine game level inside Houdini's Solaris context.\nThe source data was unorganized and production-heavy, consisting of 600-800 unique assets instanced between 45,000 and 60,000 times—complete with materials,\nprops, decals, and foliage. I successfully built and executed a custom data pipeline to port and optimize this environment under USD, managing over 95% of the final on-screen set.\nAdditionally, I supervised the technical layout adjustments, final lookdev approvals, specialized render layer optimization, and editorial review conform.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Unreal to USD Environment Porting Pipeline",
+      "body": "Manually rebuilding the game map would have been impossible within the deadline.\nI designed a semi-automated pipeline that parsed complex asset, material, and transform data out of Unreal Engine.\nThis data was then ingested into Solaris, automatically reconstructing the entire environment under USD.\nBy preserving and utilizing the original transform data, all 60,000+ assets automatically snapped to their correct instanced locations."
+    },
+    {
+      "title": "Large-Scale Scene Optimization and Instancing",
+      "body": "To keep the extremely detailed environment renderable and lightweight, I engineered the ingest tool to maximize USD native instancing.\nThis drastically reduced the memory footprint on the render farm and viewport lag, making a massive scene highly manageable for layout and\nlighting artists without sacrificing visual quality."
+    },
+    {
+      "title": "Hero Asset Lookdev and Set Dressing Variations",
+      "body": "While 95% of the environment was automated, close-up \"hero\" shots required manual flexibility.\nI structured the USD hierarchy to allow seamless overrides, enabling quick asset modifications, material tweaks,\nand custom lookdev adjustments when requested by the director. I was also responsible for executing layout changes on\nspecific locations to better serve the cinematic's narrative and framing."
+    },
+    {
+      "title": "Advanced Render Layers",
+      "body": "I managed the render pipeline and resource allocation, creating optimized render layers to prevent production bottlenecks.\nDue to high artistic demands regarding glass reflections and refractive surfaces, I developed specialized technical AOV setups and custom utility passes\nto give the compositing team total control over complex material layers."
+    },
+    {
+      "title": "Editorial Integration, Review Cuts",
+      "body": "I managed the preparation and formatting of daily review playblasts and conform edits.\nThis ensured that editorial changes were instantly updated, correctly color-managed, and perfectly aligned with the director's pacing requirements\nthroughout the fast-paced production."
+    }
+  ]
+}

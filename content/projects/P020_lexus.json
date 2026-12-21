@@ -1,0 +1,53 @@
+{
+  "id": "P020",
+  "order": 20,
+  "slug": "lexus",
+  "legacyRedirects": [
+    "portfolio/pages/P020_Lexus.html"
+  ],
+  "title": "Lexus R&D",
+  "cardTitle": "Lexus",
+  "category": "Inhouse",
+  "client": "Ionart Studios",
+  "studio": "",
+  "date": "2018-12-15",
+  "projectUrl": "https://ionartstudios.com/projects/project-lexus",
+  "projectUrlLabel": "ionartstudios.com",
+  "coverImage": "assets/images/portfolio/Lexus.webp",
+  "bgImage": "assets/images/backgrounds/LEX_BG.webp",
+  "role": "3D Generalist (R&D / Technical Test)",
+  "stack": [
+    "Maya",
+    "Redshift"
+  ],
+  "focus": [
+    "Automotive Asset Prep",
+    "Shading",
+    "Lookdev",
+    "Render Pass Setup"
+  ],
+  "video": {
+    "provider": "vimeo",
+    "id": "306348505",
+    "aspect": "16x9",
+    "title": "Lexus — Lexus",
+    "posterImage": "assets/images/vimeo/306348505.webp"
+  },
+  "seoDescription": "Lexus (Inhouse) breakdown by Jákli-Pallai István — 3D Generalist (R&D / Technical Test). Stack: Maya, Redshift. Focus: Automotive Asset Prep, Shading.",
+  "summary": "An internal studio technical test focused on creating a fictitious commercial for a Lexus vehicle.\nOperating within a Maya and Redshift pipeline, this R&D project was designed to test high-end automotive rendering workflows\nand asset preparation benchmarks.\nMy role involved preparing and fixing the high-fidelity vehicle model, executing realistic automotive look development,\nand configuring the technical rendering architecture.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Model Clean-up",
+      "body": "I ingested and repaired complex production geometry within Maya.\nMy focus was on optimizing heavy topology, fixing shading artifacts, and remodeling specific sections where necessary\nto ensure the assets were completely artifact-free and ready for high-resolution rendering."
+    },
+    {
+      "title": "Lookdev",
+      "body": "I authored and fine-tuned advanced material networks using Redshift.\nI established the final visual style, surface properties, and realistic texture responses for both environment and hero assets,\nensuring they reacted correctly under any lighting setup."
+    },
+    {
+      "title": "Render Layer Setup & Optimization",
+      "body": "I structured the final render scenes and configured multi-pass AOV layouts.\nI heavily optimized heavy geometry and Redshift sampling settings to maintain maximum visual quality while keeping render times\nefficient under tight production deadlines."
+    }
+  ]
+}

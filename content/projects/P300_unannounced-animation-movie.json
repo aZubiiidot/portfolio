@@ -1,0 +1,50 @@
+{
+  "id": "P300",
+  "order": 300,
+  "slug": "unannounced-animation-movie",
+  "legacyRedirects": [
+    "portfolio/pages/P300_Unannounced_Movie.html"
+  ],
+  "title": "Unannounced Movie",
+  "cardTitle": "Unannounced Animation Movie",
+  "category": "Movie",
+  "client": "Unannounced",
+  "studio": "Ionart Studios",
+  "date": "2026-05-01",
+  "projectUrl": null,
+  "projectUrlLabel": "Unannounced",
+  "coverImage": "assets/images/portfolio/defaultImage.webp",
+  "bgImage": null,
+  "role": "Technical Artist / Pipeline TD",
+  "stack": [
+    "Houdini (SOPs/VEX)",
+    "AYON",
+    "USD",
+    "Python",
+    "JSON Parsing"
+  ],
+  "focus": [
+    "Scene Ingest Automation",
+    "Custom HDA Development",
+    "FX Review Pipelines",
+    "USD Asset Composition"
+  ],
+  "video": null,
+  "seoDescription": "Unannounced Animation Movie (Movie) breakdown by Jákli-Pallai István — Technical Artist / Pipeline TD. Stack: Houdini (SOPs/VEX), AYON, USD, Python.",
+  "summary": "This ongoing project is an upcoming animated feature film currently in development.\nVisually, the movie requires a wide variety of dynamic effects to support the story.\nThe production involves creating and managing a diverse range of simulations in Houdini,\nincluding smoke, fire, dust, explosions, fluid dynamics, and particle systems across various scenes.",
+  "tasksIntro": "With over 250 effects spread across more than 100 shots, manual scene assembly and asset delivery\nwould have created massive production bottlenecks. My job was to automate these workflows inside\nHoudini and streamline our review pipeline using AYON.",
+  "tasks": [
+    {
+      "title": "Automated Scene Ingest & Assembly",
+      "body": "The client provided layout data via Alembic caches accompanied\nby multiple JSON files describing the scene hierarchy. To eliminate manual setup for the artists,\nI built a custom HDA.\nBased on the shot data initialized through AYON, the tool parses the main\nJSON and its nested references, extracts asset paths, transformation data, and instance counts.\nWith a single click, it builds the entire scene at the SOP level, automatically double-checking\nand validating frame ranges between both pipelines. It also features a version-comparison mode\nto visually flag updates if the client delivers new scene data."
+    },
+    {
+      "title": "Pipeline & Review Optimization",
+      "body": "As our team transitioned to AYON for pipeline management,\nI focused on leveraging its capabilities to optimize our daily operations.\nI helped implement and refine the automated FX review publishing workflow, ensuring that simulations could be seamlessly\nreviewed, iterated on, and approved internally before any final files were packaged for delivery."
+    },
+    {
+      "title": "Structured USD Export Pipeline",
+      "body": "The client required all finalized effects to be delivered within a\nstrict, predefined USD hierarchy.\nTo handle this, I engineered a multi-node toolset that automatically\ndetects the data type of various effects (volumes, particles, geometry) and caches them out to the correct\nlocations with strict naming conventions.\nThe tool then automatically compiles these caches into a final\nUSD composition, making the assets ready for the client to drop directly into their master scene without\nany additional technical adjustment."
+    }
+  ]
+}

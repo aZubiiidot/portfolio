@@ -1,0 +1,57 @@
+{
+  "id": "P040",
+  "order": 40,
+  "slug": "titan-quest-atlantis",
+  "legacyRedirects": [
+    "portfolio/pages/P040_Titan_Quest_Atlantis.html"
+  ],
+  "title": "Titan Quest: Atlantis",
+  "cardTitle": "Titan Quest: Atlantis",
+  "category": "Cinematic",
+  "client": "THQ Nordic",
+  "studio": "",
+  "date": "2019-04-10",
+  "projectUrl": "https://titanquest.thqnordic.com/",
+  "projectUrlLabel": "titanquest.thqnordic.com",
+  "coverImage": "assets/images/portfolio/Titan_Quest_Atlantis.webp",
+  "bgImage": "assets/images/backgrounds/TQA_BG.webp",
+  "role": "3D Generalist | Contractor",
+  "stack": [
+    "Maya",
+    "Redshift"
+  ],
+  "focus": [
+    "Set Asset Prep",
+    "Shading",
+    "Lookdev",
+    "Set Dressing from Concept",
+    "Render Layer Management"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "VIyZi9-PrmU",
+    "aspect": "16x9",
+    "title": "Titan Quest: Atlantis — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Titan Quest: Atlantis (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist | Contractor. Stack: Maya, Redshift. Focus: Set Asset Prep, Shading.",
+  "summary": "A 30-second cinematic announcement trailer for a video game expansion.\nUtilizing a native Maya and Redshift pipeline, my responsibilities focused on translating environment concept art into fully realized 3D sets.\nI handled the front-end asset preparation, complete look development and shading, environment layout, set dressing,\nand the technical structuring of all final render layers for post-production.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Set Asset Preparation",
+      "body": "I ingested and prepared various environment assets within Maya, ensuring clean topology and production-ready UVs suitable for detailed lookdev and rendering."
+    },
+    {
+      "title": "Shading, Lookdevelopment",
+      "body": "I created and optimized complex material networks inside Redshift, establishing the final visual style, surface textures, and material responses for the expansion's new environments."
+    },
+    {
+      "title": "Set Dressing",
+      "body": "I assembled the 3D environments according to detailed concept art, populating the sets to achieve the required depth, composition, and atmosphere for the cinematic."
+    },
+    {
+      "title": "Render Layer Management",
+      "body": "I structured the final render layers and created comprehensive technical utility passes to ensure a smooth, flexible workflow for the compositing team."
+    }
+  ]
+}

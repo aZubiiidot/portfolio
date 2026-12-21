@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to {{TARGET_URL}}</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="{{TARGET_URL}}">
+  <meta http-equiv="refresh" content="0; url={{TARGET_PATH}}">
+  <script>window.location.replace("{{TARGET_PATH}}");</script>
+</head>
+<body style="background:#111;color:#fff;font-family:sans-serif;padding:2rem;">
+  <p>Redirecting to <a href="{{TARGET_PATH}}" style="color:#ff534a;">{{TARGET_URL}}</a>…</p>
+</body>
+</html>

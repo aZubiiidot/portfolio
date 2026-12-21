@@ -1,0 +1,64 @@
+{
+  "id": "P290",
+  "order": 290,
+  "slug": "star-trek-shadow-frontier",
+  "legacyRedirects": [
+    "portfolio/pages/P290_Star_Trek_Shadow_Frontier.html",
+    "portfolio/pages/P290_Unannounced_Game.html"
+  ],
+  "title": "Star Trek: Shadow Frontier",
+  "cardTitle": "Star Trek: Shadow Frontier",
+  "category": "Cinematic",
+  "client": "Paramount Games",
+  "studio": "Ionart Studios",
+  "date": "2025-10-01",
+  "projectUrl": "https://store.steampowered.com/app/4744030/Star_Trek_Shadow_Frontier/",
+  "projectUrlLabel": "Steam Store Page",
+  "coverImage": "assets/images/portfolio/shadowFrontier.webp",
+  "bgImage": "assets/images/backgrounds/ShadowBG.webp",
+  "role": "Lead Technical Artist",
+  "stack": [
+    "Houdini",
+    "Maya",
+    "USD / Solaris",
+    "Karma",
+    "ACES / OCIO"
+  ],
+  "focus": [
+    "Pipeline Architecture",
+    "Multi-DCC Synchronization",
+    "Layout Automation",
+    "Render Optimization"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "K2hcks9X50E",
+    "aspect": "16x9",
+    "title": "Star Trek: Shadow Frontier — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Star Trek: Shadow Frontier (Cinematic) breakdown by Jákli-Pallai István — Lead Technical Artist. Stack: Houdini, Maya, USD / Solaris, Karma, ACES / OCIO.",
+  "summary": "This project involved a 90-second cinematic trailer for an upcoming sci-fi horror game.\nMy role on this production was Lead Technical Artist, overseeing the entire technical workflow from asset ingest all the way to final rendering under a tight deadline.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Asset Ingest & Karma/USD Setup",
+      "body": "We received several in-game models that needed to be converted\ninto high-quality, production-ready assets.\nI managed the translation of these assets into a USD-based workflow, setting them up for lookdev and rendering inside Houdini’s Karma."
+    },
+    {
+      "title": "Centralized USD Layout & Parallel Workflows",
+      "body": "Animation and directing took place in Maya. To kickstart the production, I built an initial layout template and proxy asset package for our layout artist.\nThanks to a centralized USD asset pipeline, the Maya animation scenes and the final render scenes stayed perfectly synchronized. Any asset updates or geometry fixes populated instantly across all DCCs."
+    },
+    {
+      "title": "Asset Variants for the Director",
+      "body": "I implemented USD variants for key assets directly within the Maya layout stage. This allowed the director to easily toggle and choose between different asset variations on the fly, directly inside their working viewport."
+    },
+    {
+      "title": "Non-Linear Light & Render Pipeline",
+      "body": "Because the USD hierarchy was structured correctly from day one, lighting and rendering could happen concurrently with animation and layout tweaks.\nThere was no need to wait for \"final\" locks; the rendering scene updated progressively as the layout evolved."
+    },
+    {
+      "title": "Technical AOVs & Editorial Delivery",
+      "body": "I designed the technical render pass (AOV) strategies tailored to the compositing team's specific needs, creating custom utility layers and fine-tuning geometries whenever necessary.\nAdditionally, I managed the editorial conform/cut deliveries and enforced a strict color management workflow to guarantee that visual consistency was maintained from the first layout playblasts to the final composited frames under a very short schedule."
+    }
+  ]
+}

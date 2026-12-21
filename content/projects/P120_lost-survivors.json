@@ -1,0 +1,51 @@
+{
+  "id": "P120",
+  "order": 120,
+  "slug": "lost-survivors",
+  "legacyRedirects": [
+    "portfolio/pages/P120_Lost_Survivors.html"
+  ],
+  "title": "Lost Survivors",
+  "cardTitle": "Lost Survivors",
+  "category": "Cinematic",
+  "client": "InnoGames",
+  "studio": "Ionart Studios",
+  "date": "2021-09-18",
+  "projectUrl": "https://www.youtube.com/watch?v=Q6UK4H-MJwY",
+  "projectUrlLabel": "youtube.com",
+  "coverImage": "assets/images/portfolio/Lost_Survivors.webp",
+  "bgImage": "assets/images/backgrounds/LS_BG.webp",
+  "role": "3D Generalist",
+  "stack": [
+    "Maya",
+    "Redshift"
+  ],
+  "focus": [
+    "Asset Shading and Lookdev",
+    "Set Dressing",
+    "Render Pass Setup"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "Q6UK4H-MJwY",
+    "aspect": "16x9",
+    "title": "Lost Survivors — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Lost Survivors (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist. Stack: Maya, Redshift. Focus: Asset Shading and Lookdev, Set Dressing.",
+  "summary": "A 20-second cinematic trailer for a mobile game title. Utilizing a native Maya and Redshift workflow, the production demanded a fast turnaround.\nMy responsibilities were focused on the front-end asset preparation and the technical backend of the rendering stage: handling shading, lookdev,\nminor set dressing, and structuring the final render layers.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Asset Shading & Lookdevelopment",
+      "body": "I rebuilt and fine-tuned material networks inside Maya, optimizing shaders for the Redshift engine\nto ensure high-quality visuals fitting for a mobile game cinematic."
+    },
+    {
+      "title": "Environment Set Dressing",
+      "body": "I assisted in assembling the digital sets, placing props and asset elements according to the layout and composition requirements."
+    },
+    {
+      "title": "Render Layer Preparation",
+      "body": "I set up the final rendering passes and technical layers, ensuring that all geometry,\nlighting paths, and utility masks were organized correctly for the compositing pipeline."
+    }
+  ]
+}

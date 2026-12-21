@@ -1,0 +1,45 @@
+{
+  "id": "P110",
+  "order": 110,
+  "slug": "the-white-wall",
+  "legacyRedirects": [
+    "portfolio/pages/P110_The_White_Wall.html"
+  ],
+  "title": "The White Wall | TV Series",
+  "cardTitle": "The White Wall",
+  "category": "TV Series",
+  "client": "SVT",
+  "studio": "Ionart Studios",
+  "date": "2019-10-20",
+  "projectUrl": "https://www.imdb.com/title/tt9648870/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/The_White_Wall.webp",
+  "bgImage": "assets/images/backgrounds/WW_BG.webp",
+  "role": "VFX / Compositing Generalist",
+  "stack": [
+    "Maya",
+    "Fusion Studio"
+  ],
+  "focus": [
+    "Set Extensions and Compositing"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "MKJPk22ElwM",
+    "aspect": "16x9",
+    "title": "The White Wall — Video Breakdown / Trailer"
+  },
+  "seoDescription": "The White Wall (TV Series) breakdown by Jákli-Pallai István — VFX / Compositing Generalist. Stack: Maya, Fusion Studio. Focus: Set Extensions and Compositing.",
+  "summary": "A television series project where I provided targeted visual effects support.\nMy responsibilities were focused on executing minor digital compositing tasks and setting up environment set extensions utilizing Maya and Fusion Studio.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Set Extensions",
+      "body": "I assisted in extending practical sets using 3D elements and matte concepts created within Maya."
+    },
+    {
+      "title": "Compositing",
+      "body": "I performed final shot integration in Fusion Studio, blending the digital environment extensions with the live-action plates."
+    }
+  ]
+}

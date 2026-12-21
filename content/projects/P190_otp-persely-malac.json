@@ -1,0 +1,63 @@
+{
+  "id": "P190",
+  "order": 190,
+  "slug": "otp-persely-malac",
+  "legacyRedirects": [
+    "portfolio/pages/P190_OTP.html"
+  ],
+  "title": "OTP Persely",
+  "cardTitle": "OTP Persely Malac",
+  "category": "Commercial",
+  "client": "OTP Bank Magyarország",
+  "studio": "Ionart Studios",
+  "date": "2023-09-09",
+  "projectUrl": "https://www.youtube.com/watch?v=dhNH8aod2gE",
+  "projectUrlLabel": "youtube.com",
+  "coverImage": "assets/images/portfolio/OTP.webp",
+  "bgImage": "assets/images/backgrounds/OTP_BG.webp",
+  "role": "VFX Generalist / Pipeline TD",
+  "stack": [
+    "Houdini (Solaris/Karma)",
+    "Nuke",
+    "ACES Color Management",
+    "Camera Tracking",
+    "Editorial and Delivery"
+  ],
+  "focus": [
+    "End-to-End Color Pipeline",
+    "3D Camera Tracking",
+    "Rendering and Technical Layers",
+    "Multi-Format Mastering and Client Communication"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "dhNH8aod2gE",
+    "aspect": "16x9",
+    "title": "OTP Persely Malac — Video Breakdown / Trailer"
+  },
+  "seoDescription": "OTP Persely Malac (Commercial) breakdown by Jákli-Pallai István — VFX Generalist / Pipeline TD. Stack: Houdini (Solaris/Karma), Nuke, ACES Color Management.",
+  "summary": "This project was a live-action television commercial for a banking client, featuring an animated 3D character integrated seamlessly into the real-world footage.\nGiven the fast-paced nature and high quality standards of commercial production, I acted as a core VFX Generalist,\nhandling the pipeline from initial plate ingest to the final multi-format delivery.\nI established a strict ACES color workflow, tracked the live-action plates, set up the technical render layers,\nand managed the final conform for various broadcast and social media formats.\nI also actively participated in technical communication with the client throughout the production.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "End-to-End Color Management (ACES)",
+      "body": "I was responsible for ingesting the live-action plates into an ACES workspace to ensure linear, accurate lighting reproduction for the 3D character integration.\nI also managed the final color transformation pipeline, accurately applying the project's creative LUTs to match the required delivery standards."
+    },
+    {
+      "title": "3D Camera Tracking and Matchmove",
+      "body": "I performed the 3D tracking for the live-action shots, reconstructing precise virtual cameras and\nscene geometry so that the animated character perfectly locked to the physical environment and the main actor."
+    },
+    {
+      "title": "Lighting, Rendering and Technical AOVs",
+      "body": "Using Solaris/Karma, I managed the lighting adjustments and generated the necessary render passes.\nI provided the compositing team with clean, optimized technical layers and utility AOVs to ensure smooth\nintegration and proper shadow/reflection blending on the practical sets."
+    },
+    {
+      "title": "Editorial Conform and Social Media Mastering",
+      "body": "I handled the final edit and formatting for the campaign, rendering and mastering the commercial into multiple\naspect ratios and technical delivery formats tailored for television broadcast and various social media platforms."
+    },
+    {
+      "title": "Client Communication",
+      "body": "I assisted in client-facing communication, translating feedback into technical action points and presenting intermediate\nprogress versions to ensure the final output aligned with the client’s expectations."
+    }
+  ]
+}

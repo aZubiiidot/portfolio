@@ -1,0 +1,39 @@
+<div class="container">
+  <div class="px-2 px-md-5 py-4 py-md-5">
+    <header class="mt-5 pt-4 mb-4" data-reveal>
+      <div class="section-header">
+        <span class="introduction mb-3 d-block">Recent Works</span>
+        <h1 class="name mb-4 txt-fx slide-up text-uppercase">Portfolio</h1>
+      </div>
+      <p class="fillingText mb-4" style="font-size: 1.08rem;">
+        Over the years, I’ve had the chance to work on various cinematics, feature films, TV series, and VFX projects.
+        While the focus on screen is always on the visuals, I was working under the hood—building
+        the custom tools, scripting helpers, and procedural setups that made the daily production
+        grind smoother. Explore each project below for a breakdown of what I did and how I solved specific technical tasks on the floor.
+      </p>
+    </header>
+
+    <div id="portfolio-filters" class="portfolio-filters" role="group" aria-label="Filter projects by category">
+      {{FILTER_BUTTONS}}
+    </div>
+
+    <nav class="portfolio-hub-links mb-3" aria-label="Curated discipline collections">
+      <span class="portfolio-hub-label">Explore by focus:</span>
+      {{HUB_LINKS}}
+    </nav>
+
+    <p id="portfolio-count" class="text-muted small mb-4">{{TOTAL_COUNT}} projects</p>
+
+    <div id="masonry-portfolio-wrapper" class="row row-cols-2 row-cols-lg-3 g-4">
+      {{PORTFOLIO_CARDS}}
+    </div>
+
+    <section id="contact" class="pt-5 mt-5">
+      <div class="container">
+        <a href="/contact/" class="contact-link d-inline-block">
+          <h2 class="name mb-4 text-uppercase" style="font-size: 3rem;">Contact Me</h2>
+        </a>
+      </div>
+    </section>
+  </div>
+</div>

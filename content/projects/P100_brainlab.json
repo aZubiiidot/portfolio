@@ -1,0 +1,53 @@
+{
+  "id": "P100",
+  "order": 100,
+  "slug": "brainlab",
+  "legacyRedirects": [
+    "portfolio/pages/P100_BrainLab.html"
+  ],
+  "title": "BrainLab | Commercial",
+  "cardTitle": "BrainLab",
+  "category": "Commercial",
+  "client": "BrainLab",
+  "studio": "",
+  "date": "2018-10-20",
+  "projectUrl": "https://www.brainlab.com/radiosurgery-products/exactrac/",
+  "projectUrlLabel": "brainlab.com",
+  "coverImage": "assets/images/portfolio/BrainLab.webp",
+  "bgImage": "assets/images/backgrounds/BRAIN_BG.webp",
+  "role": "3D Generalist",
+  "stack": [
+    "Maya",
+    "Redshift",
+    "Fusion Studio"
+  ],
+  "focus": [
+    "CAD Model Clean-up",
+    "Shading and Lookdev",
+    "Basic Compositing"
+  ],
+  "video": {
+    "provider": "vimeo",
+    "id": "395749119",
+    "aspect": "16x9",
+    "title": "BrainLab — Brainlab ASTRO Commercial",
+    "posterImage": "assets/images/vimeo/395749119.webp"
+  },
+  "seoDescription": "BrainLab (Commercial) breakdown by Jákli-Pallai István — 3D Generalist. Stack: Maya, Redshift, Fusion Studio. Focus: CAD Model Clean-up, Shading and Lookdev.",
+  "summary": "A short online marketing video for a medical technology device.\nThe workflow relied on Maya, Redshift, and Fusion Studio. My primary responsibility was transforming high-density engineering CAD models into optimized,\nrender-ready production assets, handling clean-up, lookdev, and minor compositing support.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "CAD Model Clean-up",
+      "body": "I ingested raw engineering models into Maya, cleaning up heavy geometry, resolving shading artifacts,\nand remodeling specific parts where necessary to ensure artifact-free rendering."
+    },
+    {
+      "title": "Shading & Lookdevelopment",
+      "body": "I created clean, realistic material networks inside Redshift to accurately represent the\ndevice's physical surfaces and internal components."
+    },
+    {
+      "title": "Compositing Support",
+      "body": "I assisted in the final post-production phase inside Fusion Studio, helping to blend the 3D\nrenders with graphic overlays and text elements for the marketing delivery."
+    }
+  ]
+}

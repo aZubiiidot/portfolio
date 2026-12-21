@@ -1,0 +1,17 @@
+# Build output
+dist/
+
+# Local Python tooling
+.venv/
+__pycache__/
+*.pyc
+
+# Local-only raw assets, archived templates & local AI guides (never committed or deployed)
+raw_media/
+_local_archive/
+AGENTS.md
+docs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

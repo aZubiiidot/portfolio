@@ -1,0 +1,41 @@
+{
+  "id": "P200",
+  "order": 200,
+  "slug": "halo",
+  "legacyRedirects": [
+    "portfolio/pages/P200_Halo.html"
+  ],
+  "title": "HALO TV Series",
+  "cardTitle": "Halo",
+  "category": "TV Series",
+  "client": "Showtime",
+  "studio": "Ionart Studios",
+  "date": "2023-10-10",
+  "projectUrl": "https://www.imdb.com/title/tt2934286",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Halo.webp",
+  "bgImage": "assets/images/backgrounds/HALO_BG.webp",
+  "role": "Technical Assistant / Editorial Support",
+  "stack": [
+    "Review and Data Management"
+  ],
+  "focus": [
+    "Review Media Preparation",
+    "Technical Quality Control"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "GBEgoaLZzXM",
+    "aspect": "16x9",
+    "title": "Halo — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Halo (TV Series) breakdown by Jákli-Pallai István — Technical Assistant / Editorial Support. Stack: Review and Data Management.",
+  "summary": "I joined the production team to provide dedicated technical support during the post-production phase.\nMy contribution was focused on a specific, essential pipeline task: managing, formatting, and preparing the daily review cuts and playblasts.\nI ensured that all shot iterations were correctly packaged and ready for internal and client evaluations.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "Review Media Preparation",
+      "body": "I was responsible for exporting, formatting, and organizing daily playblasts and shot versions.\nI ensured all media adhered to strict naming conventions, frame ranges, and technical specifications before\nthey were submitted to the tracking and review platforms for evaluation."
+    }
+  ]
+}

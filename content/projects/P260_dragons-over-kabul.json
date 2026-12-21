@@ -1,0 +1,62 @@
+{
+  "id": "P260",
+  "order": 260,
+  "slug": "dragons-over-kabul",
+  "legacyRedirects": [
+    "portfolio/pages/P260_Operation_Kabul.html"
+  ],
+  "title": "Dragons Over Kabul",
+  "cardTitle": "Dragons Over Kabul",
+  "category": "Movie",
+  "client": "Sárkányok Produkció Kft.",
+  "studio": "",
+  "date": "2025-08-01",
+  "projectUrl": "https://www.imdb.com/title/tt34375721/",
+  "projectUrlLabel": "imdb.com",
+  "coverImage": "assets/images/portfolio/Operation_Kabul.webp",
+  "bgImage": "assets/images/backgrounds/OPS_BG.webp",
+  "role": "3D Generalist / Technical Artist | Contractor",
+  "stack": [
+    "Houdini (Solaris/Karma)",
+    "USD",
+    "Nuke",
+    "Editorial Basics"
+  ],
+  "focus": [
+    "Asset Variant Preparation",
+    "Set Extensions & Layout",
+    "Rendering",
+    "Basic Compositing"
+  ],
+  "video": {
+    "provider": "youtube",
+    "id": "c383eqWwVfc",
+    "aspect": "21x9",
+    "title": "Dragons Over Kabul — Video Breakdown / Trailer"
+  },
+  "seoDescription": "Dragons Over Kabul (Movie) breakdown by Jákli-Pallai István — 3D Generalist / Technical Artist | Contractor. Stack: Houdini (Solaris/Karma), USD, Nuke.",
+  "summary": "This project was a live-action action-drama feature film based on a true story.\nMy main role was to support the 3D pipeline and environment teams with digital set extensions.\nI set up a semi-automated asset pipeline to create standardized USD assets with variants,\nmaking it easier for the set-dressing artists to do their work.\nI was also responsible for assembling and rendering a few scenes, doing basic compositing work in Nuke for simpler shots,\nand helping the editorial team package color-accurate review deliveries.",
+  "tasksIntro": "",
+  "tasks": [
+    {
+      "title": "USD Asset Variants for Set Dressing",
+      "body": "I developed a semi-automated process to prepare incoming models as production-ready USD assets.\nBy building multiple variants into these assets, I made it easier for the set-dressing artists to quickly\ntoggle between different options inside their layouts."
+    },
+    {
+      "title": "Set Extensions, Scene Assembly",
+      "body": "I helped assemble and expand the digital environments for a few sequences.\nWorking within Solaris, I positioned assets, managed basic shading, and made sure\nthe digital elements aligned properly with the live-action plates."
+    },
+    {
+      "title": "Lighting and Rendering",
+      "body": "For a handful of shots, I set up the basic lighting and rendered the passes using Houdini's Karma.\nMy focus was simply ensuring the digital extensions matched the plate lighting and rendering them out efficiently."
+    },
+    {
+      "title": "Nuke Compositing",
+      "body": "When the shots weren't overly complex, I helped the compositing team in Nuke.\nI did basic integration of our 3D elements with the live-action footage, checking grain\nand black levels to make the final match invisible."
+    },
+    {
+      "title": "Editorial Technical Support",
+      "body": "I assisted the editorial workflow by ensuring that all daily review playblasts were exported\nwith the correct color spaces and naming conventions, guaranteeing consistent visuals during team reviews."
+    }
+  ]
+}
