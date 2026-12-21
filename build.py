@@ -513,7 +513,10 @@ def render_footer(site: dict, social_html: str) -> str:
 def build_base_jsonld(site: dict, base_url: str) -> dict:
     person_id = f"{base_url}/#person"
     website_id = f"{base_url}/#website"
-    alt_names = site["author"].get("alternateNames") or [site["author"]["alternateName"]]
+    alt_names = list(site["author"].get("alternateNames") or [site["author"]["alternateName"]])
+    for extra_name in site["author"].get("schemaAlternateNames", []):
+        if extra_name not in alt_names:
+            alt_names.append(extra_name)
     company = site["author"].get("currentCompany", "Accenture")
     return {
         "@context": "https://schema.org",
