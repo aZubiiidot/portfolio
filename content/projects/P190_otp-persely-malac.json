@@ -41,23 +41,23 @@
   "tasks": [
     {
       "title": "End-to-End Color Management (ACES)",
-      "body": "I was responsible for ingesting the live-action plates into an ACES workspace to ensure linear, accurate lighting reproduction for the 3D character integration.\nI also managed the final color transformation pipeline, accurately applying the project's creative LUTs to match the required delivery standards."
+      "body": "Live-action plates ingested into an ACES workspace supported linear, accurate lighting reproduction for 3D character integration.\nThe final color-transform pipeline applied the project's creative LUTs accurately to match required delivery standards."
     },
     {
       "title": "3D Camera Tracking and Matchmove",
-      "body": "I performed the 3D tracking for the live-action shots, reconstructing precise virtual cameras and\nscene geometry so that the animated character perfectly locked to the physical environment and the main actor."
+      "body": "3D camera tracking on the live-action shots reconstructed precise virtual cameras and\nscene geometry so the animated character locked cleanly to the physical environment and main actor."
     },
     {
       "title": "Lighting, Rendering and Technical AOVs",
-      "body": "Using Solaris/Karma, I managed the lighting adjustments and generated the necessary render passes.\nI provided the compositing team with clean, optimized technical layers and utility AOVs to ensure smooth\nintegration and proper shadow/reflection blending on the practical sets."
+      "body": "Using Solaris/Karma, I managed the lighting adjustments and generated the necessary render passes.\nClean technical layers and utility AOVs gave the compositing team reliable\nintegration and proper shadow/reflection blending on the practical sets."
     },
     {
       "title": "Editorial Conform and Social Media Mastering",
-      "body": "I handled the final edit and formatting for the campaign, rendering and mastering the commercial into multiple\naspect ratios and technical delivery formats tailored for television broadcast and various social media platforms."
+      "body": "Final edit and formatting rendered and mastered the campaign into multiple\naspect ratios and delivery formats tailored for television broadcast and social media platforms."
     },
     {
       "title": "Client Communication",
-      "body": "I assisted in client-facing communication, translating feedback into technical action points and presenting intermediate\nprogress versions to ensure the final output aligned with the client's expectations."
+      "body": "Direct client-facing support translated feedback into technical action points and presented intermediate\nprogress cuts to keep final output aligned with the client's expectations."
     }
   ]
 }

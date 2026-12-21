@@ -45,19 +45,19 @@
     },
     {
       "title": "Asset Ingest, Lookdev and Shading",
-      "body": "I managed the technical setup and material conversion for incoming 3D assets.\nI rebuilt and optimized complex shading networks inside Redshift, ensuring that both characters and environment elements maintained consistent\nlook development under varying production lighting setups."
+      "body": "I managed the technical setup and material conversion for incoming 3D assets.\nComplex shading networks inside Redshift were rebuilt and tuned so both characters and environment elements maintained consistent\nlook development under varying production lighting setups."
     },
     {
       "title": "Set Dressing and Scene Assembly",
-      "body": "I assisted the layout team in environment assembly and set dressing within Houdini, ensuring all background and foreground elements aligned precisely\nwith the choreographed performances."
+      "body": "Environment assembly and set dressing inside Houdini supported the layout team, aligning all background and foreground elements precisely\nwith the choreographed performances."
     },
     {
       "title": "Render Optimization and Technical AOVs",
-      "body": "I played a major role in organizing the final render passes and layer breakdowns.\nI structured highly detailed utility AOVs and custom passes to provide the Nuke compositing\nteam with maximum flexibility and control over the final integration."
+      "body": "Organizing the final render passes and layer breakdowns was a major part of my work.\nDetailed utility AOVs and custom passes gave the Nuke compositing\nteam full flexibility and control over the final integration."
     },
     {
       "title": "Review Media",
-      "body": "I supervised rendering and assembly of the daily playblasts and review cuts, maintaining a clear and structured technical overview of shot\nprogress for internal reviews and director feedback."
+      "body": "Daily playblasts and review cuts were supervised through rendering and assembly, maintaining a clear technical overview of shot\nprogress for internal reviews and director feedback."
     }
   ]
 }

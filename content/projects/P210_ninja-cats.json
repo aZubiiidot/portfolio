@@ -41,7 +41,7 @@
   "tasks": [
     {
       "title": "Stylized Shader R&D",
-      "body": "I made and fine-tuned real-time, non-photorealistic shaders inside Unreal Engine to accurately replicate the artistic look and feel of the original 2D concept drawings."
+      "body": "Real-time, non-photorealistic shaders built and fine-tuned inside Unreal Engine replicated the artistic look and feel of the original 2D concept drawings."
     },
     {
       "title": "Environment Assembly",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Color-Managed Rendering and Custom AOVs",
-      "body": "I structured the final render settings using Unreal's Movie Render Queue.\nI ensured strict color management and exported custom utility passes and AOVs, providing the post-production and grading\nteams with the necessary control for final adjustments."
+      "body": "Final render settings were structured in Unreal's Movie Render Queue under managed color rules,\nexporting custom utility passes and AOVs so post-production and grading\nteams had full control over final adjustments."
     }
   ]
 }

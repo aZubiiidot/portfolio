@@ -40,11 +40,11 @@
   "tasks": [
     {
       "title": "USD Asset Variants for Set Dressing",
-      "body": "I developed a semi-automated process to prepare incoming models as production-ready USD assets.\nBy building multiple variants into these assets, I made it easier for the set-dressing artists to quickly\ntoggle between different options inside their layouts."
+      "body": "A semi-automated process prepared incoming models as production-ready USD assets.\nBuilding multiple variants into each asset let set-dressing artists quickly\ntoggle between different options inside their layouts."
     },
     {
       "title": "Set Extensions, Scene Assembly",
-      "body": "I helped assemble and expand the digital environments for a few sequences.\nWorking within Solaris, I positioned assets, managed basic shading, and made sure\nthe digital elements aligned properly with the live-action plates."
+      "body": "Digital environments were assembled and expanded across several sequences.\nWorking within Solaris, I positioned assets, managed basic shading, and made sure\nthe digital elements aligned properly with the live-action plates."
     },
     {
       "title": "Lighting and Rendering",
@@ -52,11 +52,11 @@
     },
     {
       "title": "Nuke Compositing",
-      "body": "When the shots weren't overly complex, I helped the compositing team in Nuke.\nI did basic integration of our 3D elements with the live-action footage, checking grain\nand black levels to make the final match invisible."
+      "body": "For simpler shots, Nuke integration blended our 3D elements into the live-action footage—checking grain\nand black levels to keep the final match invisible."
     },
     {
       "title": "Editorial Technical Support",
-      "body": "I assisted the editorial workflow by ensuring that all daily review playblasts were exported\nwith the correct color spaces and naming conventions, guaranteeing consistent visuals during team reviews."
+      "body": "Daily review playblasts were exported with matching color spaces and naming conventions,\nguaranteeing consistent visuals across team reviews."
     }
   ]
 }

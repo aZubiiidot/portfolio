@@ -40,19 +40,19 @@
   "tasks": [
     {
       "title": "Color Management",
-      "body": "I managed the technical ingest and export pipeline, converting the raw music video footage into an ACES workspace for compositing.\nAfter completing the VFX work, I handled the inverse transformation to ensure the final delivery exactly matched the client's original\nformat and pixel specifications."
+      "body": "Technical ingest and export ran inside an ACES workspace, converting the raw music video footage for compositing.\nAfter VFX completion, inverse transforms kept final deliveries aligned with the client's original\nformat and pixel specifications."
     },
     {
       "title": "3D Compositing",
-      "body": "I executed the compositing and seamless integration of various VFX and 3D elements into the live-action plates inside Nuke."
+      "body": "VFX and 3D elements were composited directly into the live-action plates inside Nuke."
     },
     {
       "title": "Asset Prep, Rendering",
-      "body": "I prepared the required 3D assets and set up the lighting and rendering for the stylized sequences inside Houdini.\nI generated clean render passes optimized for fast and flexible compositing."
+      "body": "Required 3D assets, lighting, and rendering for the stylized sequences were handled inside Houdini,\noutputting clean render passes built for fast and flexible compositing."
     },
     {
       "title": "Review Media Management",
-      "body": "I supervised the generation and distribution of all intermediate review versions,\nensuring the creative team could easily track progress with accurate color representations during feedback cycles."
+      "body": "Intermediate review versions were generated and distributed under supervised color checks,\nletting the creative team track progress with accurate color representation during feedback cycles."
     }
   ]
 }

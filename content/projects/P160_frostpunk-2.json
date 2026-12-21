@@ -41,19 +41,19 @@
   "tasks": [
     {
       "title": "Custom Redshift Render LOP Development",
-      "body": "I designed and implemented a custom rendering node inside Solaris to overcome the limitations of the early Redshift Hydra integration.\nI built a functional setup that managed comprehensive utility AOVs, Light ID grouping for post-lighting control,\nand custom matte extractions, creating a stable rendering foundation for the entire team."
+      "body": "A custom rendering node built inside Solaris overcame the limitations of the early Redshift Hydra integration.\nThe setup managed utility AOVs, Light ID grouping for post-lighting control,\nand custom matte extractions—creating a stable rendering foundation for the entire team."
     },
     {
       "title": "Early USD Pipeline, Lookdev Integration",
-      "body": "As this was my first major project using Solaris, I spearheaded the look development and USD asset integration pipeline.\nI managed the ingestion of external assets, rebuilt their shading networks within the USD context,\nand ensured consistent visual fidelity under the new real-time layout workflow."
+      "body": "As this was my first major project using Solaris, I spearheaded the look development and USD asset integration pipeline.\nExternal asset ingestion and USD shading-network rebuilds kept visual fidelity consistent under the new real-time layout workflow."
     },
     {
       "title": "Maya to Houdini Animation Synchronization",
-      "body": "I oversaw the massive volume of character animation data moving between Maya and Houdini.\nI ensured that all layout and character cache updates propagated smoothly into the Solaris stages\nwithout breaking the existing USD hierarchies."
+      "body": "A massive volume of character animation data moving between Maya and Houdini needed reliable sync.\nLayout and character cache updates propagated cleanly into the Solaris stages\nwithout breaking existing USD hierarchies."
     },
     {
       "title": "Full Render Layer and AOV Management",
-      "body": "I took full ownership of the technical rendering phase.\nI structured the entire scene breakdown, optimized the render settings for Redshift, and delivered clean,\nhighly segmented layers and AOVs to the compositing department."
+      "body": "Full ownership of the technical rendering phase covered the entire scene breakdown,\ntuned Redshift render settings, and clean, segmented layers and AOVs delivered to compositing."
     },
     {
       "title": "Review Pipeline and Team Collaboration",

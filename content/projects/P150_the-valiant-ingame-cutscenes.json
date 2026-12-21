@@ -40,11 +40,11 @@
   "tasks": [
     {
       "title": "Direct Creative and Technical Collaboration",
-      "body": "I managed the continuous feedback loops and technical alignment directly with the Art Director and 2D artists at KITE Games.\nThis close partnership ensured a smooth asset-delivery pipeline and allowed us to iterate quickly on visual storytelling and style updates throughout the years."
+      "body": "Continuous feedback loops and technical alignment were coordinated directly with the Art Director and 2D artists at KITE Games.\nThis close partnership supported a reliable asset-delivery pipeline and fast iteration on visual storytelling and style updates throughout the years."
     },
     {
       "title": "2.5D Parallax Animation and Scene Assembly",
-      "body": "I ingested complex, multi-layered Photoshop files into Fusion Studio, restructuring them into dynamic 2.5D spaces.\nI choreographed the cinematic virtual cameras, animated individual layers, and applied custom motion paths to bring the static illustrations\nto life with realistic depth, motion and cinematic pacing."
+      "body": "Multi-layered Photoshop files ingested into Fusion Studio were restructured into dynamic 2.5D spaces.\nVirtual camera choreography, per-layer animation, and custom motion paths brought the static illustrations\nto life with realistic depth, motion, and cinematic pacing."
     },
     {
       "title": "Atmospheric Tinting and Color Integration",
@@ -52,7 +52,7 @@
     },
     {
       "title": "VFX, Finishing and Mastering",
-      "body": "I enhanced the cutscenes with subtle visual effects, atmospheric elements, and lighting tweaks inside Fusion to glue the layers together.\nI also managed the entire mastering pipeline, handling the final encoding and formatting to guarantee flawless\nplayback within the game engine's delivery specifications."
+      "body": "Subtle visual effects, atmospheric elements, and lighting tweaks inside Fusion tied the layers together.\nThe entire mastering pipeline—including final encoding and formatting—guaranteed reliable\nplayback within the game engine's delivery specifications."
     }
   ]
 }

@@ -45,7 +45,7 @@
     },
     {
       "title": "Asset Ingest and Lookdev",
-      "body": "I was responsible for importing 3D assets from external software into Houdini, reconstructing their material networks, and performing look development\nspecifically optimized for the Redshift render engine to maintain the trailer's premium visual quality."
+      "body": "External 3D assets imported into Houdini received rebuilt material networks and look development\nspecifically tuned for Redshift to maintain the trailer's premium visual quality."
     },
     {
       "title": "Set Dressing, Scene Assembly",
@@ -53,7 +53,7 @@
     },
     {
       "title": "Render Management",
-      "body": "I set up the final render parameters and optimization in Redshift.\nI structured the render passes and generated comprehensive utility AOVs,\nensuring the compositors had all the necessary layers for precise final adjustments."
+      "body": "Final render parameters and Redshift tuning were configured alongside structured render passes and utility AOVs,\ngiving compositors all required layers for precise final adjustments."
     }
   ]
 }

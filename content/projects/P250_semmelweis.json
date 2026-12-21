@@ -38,15 +38,15 @@
   "tasks": [
     {
       "title": "Camera Tracking, Plate Alignment",
-      "body": "I performed precise camera tracking and matchmove operations for the assigned shots.\nI ensured that all virtual cameras and 3D elements locked perfectly to the live-action footage,\neliminating any sliding or alignment errors before the assets went to rendering."
+      "body": "Precise camera tracking and matchmove locked all virtual cameras and 3D elements cleanly to the live-action footage,\neliminating sliding or alignment errors before shots went to rendering."
     },
     {
       "title": "Set Extensions and Element Replacement",
-      "body": "I assisted in clean-up and environment modification tasks, placing digital environment extensions and replacing specific\nbackground elements within the scenes according to the project's historical requirements."
+      "body": "Clean-up and environment modifications supported historical accuracy, placing digital set extensions and replacing specific\nbackground elements to fit the period setting."
     },
     {
       "title": "Technical Render Layers and AOVs",
-      "body": "I set up the shading, basic lighting, and rendering for the 3D elements inside Solaris/Karma.\nMy focus was on breaking down the scenes into clean, optimized utility layers and custom AOVs\nto give the compositing artists maximum control over the final integration."
+      "body": "Shading, basic lighting, and rendering for the 3D elements ran inside Solaris/Karma.\nBreaking each scene into clean utility layers and custom AOVs\ngave the compositing artists full control over final integration."
     }
   ]
 }
