@@ -36,15 +36,15 @@
   "tasks": [
     {
       "title": "Automated Scene Ingest & Assembly",
-      "body": "The client provided layout data via Alembic caches accompanied\nby multiple JSON files describing the scene hierarchy. To eliminate manual setup for the artists,\nI built a custom HDA.\nBased on the shot data initialized through AYON, the tool parses the main\nJSON and its nested references, extracts asset paths, transformation data, and instance counts.\nWith a single click, it builds the entire scene at the SOP level, automatically double-checking\nand validating frame ranges between both pipelines. It also features a version-comparison mode\nto visually flag updates if the client delivers new scene data."
+      "body": "The client provided layout data via Alembic caches accompanied\nby multiple JSON files describing the scene hierarchy. To eliminate manual setup for the artists,\nI built a custom HDA.\nBased on the shot data initialized through AYON, the tool parses the main\nJSON and its nested references, and extracts asset paths, transformation data, and instance counts.\nWith a single click, it builds the entire scene at the SOP level, automatically validating frame ranges between both pipelines. It also features a version-comparison mode\nto visually flag updates if the client delivers new scene data."
     },
     {
       "title": "Pipeline & Review Optimization",
-      "body": "As our team transitioned to AYON for pipeline management,\nI focused on leveraging its capabilities to optimize our daily operations.\nI helped implement and refine the automated FX review publishing workflow, ensuring that simulations could be seamlessly\nreviewed, iterated on, and approved internally before any final files were packaged for delivery."
+      "body": "As our team transitioned to AYON for pipeline management,\ndaily operations were streamlined around its publishing architecture.\nRefining the automated FX review workflow ensured simulations could be seamlessly\nreviewed, iterated on, and approved internally before final delivery packaging."
     },
     {
       "title": "Structured USD Export Pipeline",
-      "body": "The client required all finalized effects to be delivered within a\nstrict, predefined USD hierarchy.\nTo handle this, I engineered a multi-node toolset that automatically\ndetects the data type of various effects (volumes, particles, geometry) and caches them out to the correct\nlocations with strict naming conventions.\nThe tool then automatically compiles these caches into a final\nUSD composition, making the assets ready for the client to drop directly into their master scene without\nany additional technical adjustment."
+      "body": "The client required all finalized effects to be delivered within a\nstrict, predefined USD hierarchy.\nTo handle this, a custom multi-node toolset automatically\ndetects each effect's data type (volumes, particles, geometry) and caches it out to the correct\nlocations with strict naming conventions,\nthen compiles those caches into a final\nUSD composition ready to drop directly into the client's master scene without\nadditional technical adjustment."
     }
   ]
 }

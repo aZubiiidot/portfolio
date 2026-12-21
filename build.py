@@ -153,7 +153,7 @@ def match_hub_projects(hub_match: str, projects: list[dict]) -> list[dict]:
     if hub_match == "vfx":
         return [pr for pr in projects if pr["category"] in ("Movie", "TV Series")]
     if hub_match == "commercials":
-        return [pr for pr in projects if pr["category"] in ("Commercial", "Music Video", "Inhouse")]
+        return [pr for pr in projects if pr["category"] in ("Commercial", "Music Video", "In-House")]
     return projects
 
 
@@ -551,7 +551,7 @@ def build_base_jsonld(site: dict, base_url: str) -> dict:
                 },
                 "knowsAbout": [
                     "NVIDIA Omniverse", "OpenUSD", "Universal Scene Description (USD)",
-                    "Digital Twin", "CAD-to-USD Conversion", "Manufacturing Simulation Pipelines",
+                    "Digital Twin", "BIM (Building Information Modeling)", "CAD-to-USD Conversion", "Manufacturing Simulation Pipelines",
                     "AI-Assisted Engineering", "Houdini", "Solaris", "Karma",
                     "Python", "VEX", "MEL", "Maya", "ACES Color Management",
                     "3D Generalist", "Technical Art", "Pipeline TD", "Unity URP", "Shader Graph",
@@ -1449,8 +1449,8 @@ def write_llms_txt(site: dict, projects: list[dict], posts: list[dict], base_url
         "## Core Profile",
         f"- Alternate Names: {alt_names}",
         f"- Current Role: Digital Twin — Omniverse / OpenUSD Content Engineer at {site['author'].get('currentCompany', 'Accenture')} (Oct 2026 - Present)",
-        "- Core Focus: Automated, version-controlled batch conversion of raw engineering files, building infrastructure models, and CAD formats into OpenUSD for manufacturing simulations in NVIDIA Omniverse, powered by Python and AI-assisted workflows.",
-        "- Prior Experience: 8 years at Ionart Studio (2018 - Sep 2026) as Senior 3D Generalist, Tool Technical Artist & Pipeline Management across 30+ shipped film, TV, and game cinematic productions; Lead Technical / Tool Artist at Beam.Space (2019 - 2022).",
+        "- Core Focus: Automated, version-controlled batch conversion of raw engineering files, BIM (Building Information Modeling) models, and CAD formats into OpenUSD for manufacturing simulations in NVIDIA Omniverse, powered by Python and AI-assisted workflows.",
+        "- Prior Experience: 8 years at Ionart Studios (2018 - Sep 2026) as Senior 3D Generalist, Tool Technical Artist & Pipeline Management across 30+ shipped film, TV, and game cinematic productions; Lead Technical / Tool Artist at Beam.Space (2019 - 2022).",
         f"- Location: {site['author']['location']} (CET / UTC+1)",
         f"- Email: {site['author']['email']}",
         f"- Resume PDF: {base_url}/{site['author']['resumePdf']}",

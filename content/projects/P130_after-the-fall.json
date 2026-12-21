@@ -6,7 +6,7 @@
     "portfolio/pages/P130_After_The_Fall.html"
   ],
   "title": "After the Fall",
-  "cardTitle": "After The Fall",
+  "cardTitle": "After the Fall",
   "category": "Cinematic",
   "client": "Vertigo",
   "studio": "",
@@ -31,19 +31,19 @@
     "provider": "youtube",
     "id": "jh5EgRzB-84",
     "aspect": "16x9",
-    "title": "After The Fall — Video Breakdown / Trailer"
+    "title": "After the Fall — Video Breakdown / Trailer"
   },
-  "seoDescription": "After The Fall (Cinematic) breakdown by Jákli-Pallai István — 3D & Compositing Generalist | Contractor. Stack: Maya, Redshift, Fusion Studio.",
-  "summary": "This project was a 90-second cinematic announcement trailer for a VR game, produced by a tight-knit team under a relatively short 4-month deadline.\nOperating within an established, native Maya/Redshift pipeline, the project required high efficiency and versatility.\nMy role spanned across the lighting, rendering, and compositing stages: I handled asset preparation and look development,\nassembled and optimized render scenes within Maya, and actively stepped into the post-production phase by compositing several\nselect shots in Fusion Studio to ensure on-time delivery.",
+  "seoDescription": "After the Fall (Cinematic) breakdown by Jákli-Pallai István — 3D & Compositing Generalist | Contractor. Stack: Maya, Redshift, Fusion Studio.",
+  "summary": "This project was a 90-second cinematic announcement trailer for a VR game, produced by a tight-knit team under a relatively short 4-month deadline.\nOperating within an established, native Maya/Redshift pipeline, the project required high efficiency and versatility.\nMy role spanned the lighting, rendering, and compositing stages: I handled asset preparation and look development,\nassembled and optimized render scenes within Maya, and actively stepped into the post-production phase by compositing several\nselect shots in Fusion Studio to ensure on-time delivery.",
   "tasksIntro": "",
   "tasks": [
     {
       "title": "Asset Preparation and Lookdev",
-      "body": "I was responsible for ingesting 3D assets into Maya, rebuilding their shader networks,\nand performing look development for Redshift to match the cinematic’s art direction."
+      "body": "I was responsible for ingesting 3D assets into Maya, rebuilding their shader networks,\nand performing look development for Redshift to match the cinematic's art direction."
     },
     {
       "title": "Scene Assembly and Render Optimization",
-      "body": "I set up and organized the final rendering scenes inside Maya.\nI focused heavily on render optimization, tuning sampling and light settings to maintain high visual\nquality while keeping render times manageable under the tight schedule."
+      "body": "I set up and organized the final rendering scenes inside Maya.\nI focused heavily on tuning sampling and light settings to maintain high visual\nquality while keeping render times manageable under the tight schedule."
     },
     {
       "title": "Technical Layer Segmentation",

@@ -36,12 +36,12 @@
     "title": "The Valiant — Video Breakdown / Trailer"
   },
   "seoDescription": "The Valiant (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist / Technical Artist. Stack: Houdini, Redshift, Maya, MEL Scripting, HDA Development.",
-  "summary": "This project was the official cinematic announcement trailer for KITE Games' strategy title,\nfeaturing intensive character animation and detailed visual effects.\nOperating within a Maya to Houdini to Redshift pipeline, I took full technical ownership of the animation ingest and character cache preparation workflow.\nI was responsible for ensuring that all character caches, custom animations, hair grooms, and secondary simulations transferred flawlessly from Maya into Houdini,\ncreating a stable, fully optimized foundation for the lighting and rendering stages.",
+  "summary": "This project was the official cinematic announcement trailer for KITE Games' strategy title,\nfeaturing intensive hero animation and detailed visual effects.\nOperating within a Maya-to-Houdini-to-Redshift pipeline, I took full technical ownership of the animation ingest and rig/cache preparation workflow.\nI was responsible for ensuring that all character caches, custom animations, hair grooms, and secondary simulations transferred flawlessly from Maya into Houdini,\ncreating a stable, fully optimized foundation for the lighting and rendering stages.",
   "tasksIntro": "",
   "tasks": [
     {
       "title": "Animation Pipeline and Tooling",
-      "body": "To streamline the massive volume of character data moving between Maya and Houdini, I developed a suite of utility tools.\nThis included writing custom MEL scripts on the Maya side for clean exports, and engineering dedicated Houdini Digital Assets (HDAs)\nto automate the rebuilding, alignment, and assignment of character caches, dynamic hair simulations, and clothing setups."
+      "body": "To streamline the massive volume of animated asset data moving between Maya and Houdini, I developed a suite of utility tools.\nThis included writing custom MEL scripts on the Maya side for clean exports, and engineering dedicated Houdini Digital Assets (HDAs)\nto automate the rebuilding, alignment, and assignment of caches, dynamic hair simulations, and clothing setups."
     },
     {
       "title": "Asset Ingest, Lookdev and Shading",
@@ -49,10 +49,10 @@
     },
     {
       "title": "Set Dressing and Scene Assembly",
-      "body": "I assisted the layout team in environment assembly and set dressing within Houdini, ensuring all background and foreground elements aligned precisely\nwith the choreographed character performances."
+      "body": "I assisted the layout team in environment assembly and set dressing within Houdini, ensuring all background and foreground elements aligned precisely\nwith the choreographed performances."
     },
     {
-      "title": "Render Optimizations and Technical AOVs",
+      "title": "Render Optimization and Technical AOVs",
       "body": "I played a major role in organizing the final render passes and layer breakdowns.\nI structured highly detailed utility AOVs and custom passes to provide the Nuke compositing\nteam with maximum flexibility and control over the final integration."
     },
     {

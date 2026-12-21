@@ -35,7 +35,7 @@
     "title": "The Valiant - Cutscenes — Video Breakdown / Trailer"
   },
   "seoDescription": "The Valiant - Cutscenes (In-Game Cutscenes) breakdown by Jákli-Pallai István — Lead VFX / Motion Generalist and Technical Contact. Stack: Fusion Studio.",
-  "summary": "This long-term project ran parallel to the development of the strategy game The Valiant.\nOver several years, I took full ownership of creating the game’s 13 narrative cinematic cutscenes,\nbridging the chapters of the story.\nWorking in a highly independent and collaborative setup, I served as the primary technical and creative contact for the studio,\nmanaging the entire production pipeline from raw asset ingest to final delivery.\nThe project required transforming flat, layered 2D artwork into immersive, animated 2.5D cinematic sequences with deep parallax effects,\nestablishing a rich, story-driven atmosphere that aligned perfectly with the game's overall aesthetic.",
+  "summary": "This long-term project ran in parallel with the development of the strategy game The Valiant.\nOver several years, I took full ownership of creating the game's 13 narrative cinematic cutscenes,\nbridging the chapters of the story.\nWorking in a highly independent yet collaborative setup, I served as the primary technical and creative contact for the studio,\nmanaging the entire production pipeline from raw asset ingest to final delivery.\nThe project required transforming flat, layered 2D artwork into immersive, animated 2.5D cinematic sequences with deep parallax effects,\nestablishing a rich, story-driven atmosphere that aligned perfectly with the game's overall aesthetic.",
   "tasksIntro": "",
   "tasks": [
     {
@@ -48,7 +48,7 @@
     },
     {
       "title": "Atmospheric Tinting and Color Integration",
-      "body": "Since the source artwork arrived primarily in grayscale, I took charge of the full digital grading and tinting process.\nFollowing the director’s stylistic guidance, I mapped out specific color palettes for each scene,\nblending the separate layers into a visually cohesive and moody final look."
+      "body": "Since the source artwork arrived primarily in grayscale, I took charge of the full digital grading and tinting process.\nFollowing the director's stylistic guidance, I mapped out specific color palettes for each scene,\nblending the separate layers into a visually cohesive and moody final look."
     },
     {
       "title": "VFX, Finishing and Mastering",

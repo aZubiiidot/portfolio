@@ -34,16 +34,16 @@
     "title": "NCIS Tony and Ziva — Video Breakdown / Trailer"
   },
   "seoDescription": "NCIS Tony and Ziva (TV Series) breakdown by Jákli-Pallai István — 3D Generalist / Technical Assistant | Contractor. Stack: Houdini (Solaris/Karma), Nuke.",
-  "summary": "This project was a crime drama streaming series, where I provided hands-on technical support across several episodes.\nMy responsibilities focused on core production asset preparation and file management. I set up and rendered basic 3D passes,\nhandled simple compositing tasks in Nuke for straightforward shots, and prepared clean, organized project files for the senior compositing team.\nI was also responsible for formatting and exporting the daily review media to ensure consistent delivery standards.",
+  "summary": "This project was a crime drama streaming series, where I provided hands-on technical support across several episodes.\nMy responsibilities focused on core production asset preparation and file management. I set up and rendered basic 3D passes,\nhandled simple compositing tasks in Nuke for straightforward shots, and prepared clean, organized project files for the senior compositors.\nI was also responsible for formatting and exporting the daily review media to ensure consistent delivery standards.",
   "tasksIntro": "",
   "tasks": [
     {
       "title": "Compositing Data Preparation",
-      "body": "I assisted the compositing workflow by organizing incoming assets, separating technical render layers, and setting up project files.\nThis allowed the senior compositors to work with clean templates without spending time on basic file management."
+      "body": "I assisted the compositing workflow by organizing incoming assets, separating technical render layers, and setting up project files.\nThis allowed the senior compositors to work with clean templates without spending time on routine file prep."
     },
     {
       "title": "Technical Rendering & Basic Comps",
-      "body": "For a handful of shots, I managed the basic rendering of CG elements using Karma.\nWhen the shots were straightforward, I also handled the initial compositing inside Nuke, integrating simple elements into the footage."
+      "body": "For a handful of shots, I managed straightforward CG element renders using Karma.\nFor simpler shots, I also handled the initial compositing inside Nuke, integrating simple elements into the footage."
     },
     {
       "title": "Review Media Management",

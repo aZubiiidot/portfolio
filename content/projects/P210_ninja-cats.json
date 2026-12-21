@@ -7,7 +7,7 @@
   ],
   "title": "Ninja Cats",
   "cardTitle": "Ninja Cats",
-  "category": "Inhouse",
+  "category": "In-House",
   "client": "Ionart Studios",
   "studio": "Ionart Studios",
   "date": "2024-04-20",
@@ -35,13 +35,13 @@
     "aspect": "16x9",
     "title": "Ninja Cats — Video Breakdown / Trailer"
   },
-  "seoDescription": "Ninja Cats (Inhouse) breakdown by Jákli-Pallai István — Unreal Engine Generalist / Pipeline TD. Stack: Unreal Engine, Maya, Version Control (Perforce).",
+  "seoDescription": "Ninja Cats (In-House) breakdown by Jákli-Pallai István — Unreal Engine Generalist / Pipeline TD. Stack: Unreal Engine, Maya, Version Control (Perforce).",
   "summary": "This project was an in-house animated series pilot and technology demonstration designed to integrate real-time rendering capabilities into the studio's production pipeline.\nMy primary role was to bridge the gap between traditional 3D animation and Unreal Engine.\nI developed custom stylized shaders based on original concept art, assembled the entire 3D environment using layout animations imported from Maya,\nand established the technical rendering pipeline.\nAdditionally, I deployed and managed the version control system to enable multiple artists to collaborate simultaneously within the Unreal project.",
   "tasksIntro": "",
   "tasks": [
     {
       "title": "Stylized Shader R&D",
-      "body": "I made and finetuned real-time, non-photorealistic shaders inside Unreal Engine to accurately replicate the artistic look and feel of the original 2D concept drawings."
+      "body": "I made and fine-tuned real-time, non-photorealistic shaders inside Unreal Engine to accurately replicate the artistic look and feel of the original 2D concept drawings."
     },
     {
       "title": "Environment Assembly",
@@ -49,7 +49,7 @@
     },
     {
       "title": "Version Control Deployment and Management",
-      "body": "To facilitate collaborative workflow, I set up and maintained a version control system for the project.\nThis allowed multiple artists to work concurrently within the same Unreal project without file conflicts or data loss."
+      "body": "To facilitate a collaborative workflow, I set up and maintained a version control system for the project.\nThis allowed multiple artists to work concurrently within the same Unreal project without file conflicts or data loss."
     },
     {
       "title": "Color-Managed Rendering and Custom AOVs",

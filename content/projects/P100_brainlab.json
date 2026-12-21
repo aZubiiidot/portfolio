@@ -30,7 +30,7 @@
     "provider": "vimeo",
     "id": "395749119",
     "aspect": "16x9",
-    "title": "BrainLab — Brainlab ASTRO Commercial",
+    "title": "BrainLab — ASTRO Commercial",
     "posterImage": "assets/images/vimeo/395749119.webp"
   },
   "seoDescription": "BrainLab (Commercial) breakdown by Jákli-Pallai István — 3D Generalist. Stack: Maya, Redshift, Fusion Studio. Focus: CAD Model Clean-up, Shading and Lookdev.",
@@ -42,7 +42,7 @@
       "body": "I ingested raw engineering models into Maya, cleaning up heavy geometry, resolving shading artifacts,\nand remodeling specific parts where necessary to ensure artifact-free rendering."
     },
     {
-      "title": "Shading & Lookdevelopment",
+      "title": "Shading & Lookdev",
       "body": "I created clean, realistic material networks inside Redshift to accurately represent the\ndevice's physical surfaces and internal components."
     },
     {

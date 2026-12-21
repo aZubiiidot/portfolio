@@ -42,23 +42,23 @@
   "tasks": [
     {
       "title": "Asset Ingest & Karma/USD Setup",
-      "body": "We received several in-game models that needed to be converted\ninto high-quality, production-ready assets.\nI managed the translation of these assets into a USD-based workflow, setting them up for lookdev and rendering inside Houdini’s Karma."
+      "body": "We received several in-game models that needed to be converted\ninto high-quality, production-ready assets.\nI managed the translation of these assets into a USD-based workflow, setting them up for lookdev and rendering inside Houdini's Karma."
     },
     {
       "title": "Centralized USD Layout & Parallel Workflows",
-      "body": "Animation and directing took place in Maya. To kickstart the production, I built an initial layout template and proxy asset package for our layout artist.\nThanks to a centralized USD asset pipeline, the Maya animation scenes and the final render scenes stayed perfectly synchronized. Any asset updates or geometry fixes populated instantly across all DCCs."
+      "body": "Animation and directing took place in Maya. To kickstart the production, an initial scene-assembly template and proxy asset package equipped our layout artist early.\nThanks to a centralized USD asset pipeline, the Maya animation scenes and final render scenes stayed perfectly synchronized—asset updates and geometry fixes propagated instantly across all DCCs."
     },
     {
       "title": "Asset Variants for the Director",
-      "body": "I implemented USD variants for key assets directly within the Maya layout stage. This allowed the director to easily toggle and choose between different asset variations on the fly, directly inside their working viewport."
+      "body": "Custom USD variants for key assets inside the Maya blocking stage let the director easily toggle and choose between different variations on the fly, directly inside the working viewport."
     },
     {
       "title": "Non-Linear Light & Render Pipeline",
-      "body": "Because the USD hierarchy was structured correctly from day one, lighting and rendering could happen concurrently with animation and layout tweaks.\nThere was no need to wait for \"final\" locks; the rendering scene updated progressively as the layout evolved."
+      "body": "Because the USD hierarchy was structured correctly from day one, lighting and rendering could happen concurrently with animation and blocking tweaks.\nThere was no need to wait for \"final\" locks; the rendering scene updated progressively as the shots evolved."
     },
     {
       "title": "Technical AOVs & Editorial Delivery",
-      "body": "I designed the technical render pass (AOV) strategies tailored to the compositing team's specific needs, creating custom utility layers and fine-tuning geometries whenever necessary.\nAdditionally, I managed the editorial conform/cut deliveries and enforced a strict color management workflow to guarantee that visual consistency was maintained from the first layout playblasts to the final composited frames under a very short schedule."
+      "body": "Tailored render-pass (AOV) strategies matched the compositing team's specific needs, backed by custom utility layers and geometry adjustments whenever necessary.\nAdditionally, editorial conform/cut deliveries and strict color management guaranteed visual consistency from the first blocking playblasts to the final composited frames on a tight schedule."
     }
   ]
 }

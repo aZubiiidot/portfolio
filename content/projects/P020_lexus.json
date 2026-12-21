@@ -7,7 +7,7 @@
   ],
   "title": "Lexus R&D",
   "cardTitle": "Lexus",
-  "category": "Inhouse",
+  "category": "In-House",
   "client": "Ionart Studios",
   "studio": "",
   "date": "2018-12-15",
@@ -30,11 +30,11 @@
     "provider": "vimeo",
     "id": "306348505",
     "aspect": "16x9",
-    "title": "Lexus — Lexus",
+    "title": "Lexus R&D - Technical Test",
     "posterImage": "assets/images/vimeo/306348505.webp"
   },
-  "seoDescription": "Lexus (Inhouse) breakdown by Jákli-Pallai István — 3D Generalist (R&D / Technical Test). Stack: Maya, Redshift. Focus: Automotive Asset Prep, Shading.",
-  "summary": "An internal studio technical test focused on creating a fictitious commercial for a Lexus vehicle.\nOperating within a Maya and Redshift pipeline, this R&D project was designed to test high-end automotive rendering workflows\nand asset preparation benchmarks.\nMy role involved preparing and fixing the high-fidelity vehicle model, executing realistic automotive look development,\nand configuring the technical rendering architecture.",
+  "seoDescription": "Lexus (In-House) breakdown by Jákli-Pallai István — 3D Generalist (R&D / Technical Test). Stack: Maya, Redshift. Focus: Automotive Asset Prep, Shading.",
+  "summary": "An internal studio technical test focused on creating a fictional commercial for a Lexus vehicle.\nOperating within a Maya and Redshift pipeline, this R&D project was designed to test high-end automotive rendering workflows\nand asset preparation benchmarks.\nMy role involved preparing and fixing the high-fidelity vehicle model, executing realistic automotive look development,\nand configuring the technical rendering architecture.",
   "tasksIntro": "",
   "tasks": [
     {
@@ -47,7 +47,7 @@
     },
     {
       "title": "Render Layer Setup & Optimization",
-      "body": "I structured the final render scenes and configured multi-pass AOV layouts.\nI heavily optimized heavy geometry and Redshift sampling settings to maintain maximum visual quality while keeping render times\nefficient under tight production deadlines."
+      "body": "I structured the final render scenes and configured multi-pass AOV layouts.\nI optimized dense geometry and Redshift sampling settings to maintain maximum visual quality while keeping render times\nefficient under tight production deadlines."
     }
   ]
 }

@@ -25,7 +25,7 @@
   ],
   "focus": [
     "Maya to Houdini Ingest Pipeline",
-    "Project Specific HDA Creation",
+    "Project-Specific HDA Creation",
     "Lookdev",
     "Set Dressing and Rendering"
   ],
@@ -36,7 +36,7 @@
     "title": "The Alters — Video Breakdown / Trailer"
   },
   "seoDescription": "The Alters (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist / Technical Artist. Stack: Houdini, Redshift, Maya, HDA Development.",
-  "summary": "This project was a 120 second cinematic announcement trailer for a high-profile video game client.\nOperating under strict, industry-standard visual expectations but with a reasonable deadline,\nthe production relied on a Maya and Houdini pipeline.\nMy role focused on supporting the asset ingest and layout workflow. Working within Houdini’s\nOBJ context and rendering with Redshift, I built custom digital assets (HDAs) to bridge the gap between Maya animations and Houdini,\ntook charge of lookdev and set dressing for various environments, and managed the technical render outputs for the compositing team.",
+  "summary": "This project was a 120-second cinematic announcement trailer for a high-profile video game client.\nOperating under strict, industry-standard visual expectations on a reasonable schedule,\nthe production relied on a Maya and Houdini pipeline.\nMy role focused on supporting the asset ingest and layout workflow. Working within Houdini's\nOBJ context and rendering with Redshift, I built custom digital assets (HDAs) to bridge the gap between Maya animations and Houdini,\ntook charge of lookdev and set dressing for various environments, and managed the technical render outputs for the compositing team.",
   "tasksIntro": "",
   "tasks": [
     {

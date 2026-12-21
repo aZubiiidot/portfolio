@@ -26,7 +26,7 @@
   ],
   "focus": [
     "Batch Asset Ingest",
-    "Multi-Source Optimization (Kitbash & Unreal)",
+    "Multi-Source Optimization (KitBash3D & Unreal)",
     "Render Management & Karma Tuning",
     "Editorial Pipelines"
   ],
@@ -37,14 +37,14 @@
     "title": "War Robots Frontiers — Video Breakdown / Trailer"
   },
   "seoDescription": "War Robots Frontiers (Cinematic) breakdown by Jákli-Pallai István — Technical Artist / Pipeline TD. Stack: Houdini (Solaris/Karma), USD, Unreal Engine.",
-  "summary": "This project involved the production of an 80-90 second game cinematic delivered under\na tight schedule of 2-3 months.\nMy primary responsibility was ensuring that both incoming client assets and newly modeled, purchased, or marketplace assets were\ningested as rapidly and efficiently as possible into Houdini's Solaris/Karma context.\nIn addition to managing the early-stage environment layout, I oversaw the technical\nrendering pipeline, strict color management, custom AOV generation for compositing, and\nautomated editorial daily deliveries.\nI also managed and monitored global render farm utilization\nthroughout the production, optimizing render efficiency and diagnosing/patching Karma-specific\nbugs under heavy deadline pressure.",
+  "summary": "This project involved the production of an 80-90 second game cinematic delivered under\na tight schedule of 2-3 months.\nMy primary responsibility was ensuring that both incoming client assets and newly modeled or marketplace assets were\ningested as rapidly and efficiently as possible into Houdini's Solaris/Karma context.\nIn addition to managing the early-stage environment layout, I oversaw the technical\nrendering pipeline, strict color management, custom AOV generation for compositing, and\nautomated daily editorial deliveries.\nI also managed and monitored global render farm utilization\nthroughout the production, optimizing render efficiency and diagnosing/patching Karma-specific\nbugs under heavy deadline pressure.",
   "tasksIntro": "",
   "tasks": [
     {
-      "title": "Automated Kitbash & Batch Ingest Pipeline",
-      "body": "To handle massive Kitbash libraries, I engineered a custom batch-processing HDA.\nThe tool automatically parsed directories of raw OBJ and FBX files, ran them through our USD Asset Builder,\ncorrectly assigned and mapped textures and shader settings on the fly, and restructured the final USD primitive hierarchy based on strict naming conventions.\nThis eliminated days of repetitive manual asset prep.",
+      "title": "Automated KitBash3D & Batch Ingest Pipeline",
+      "body": "To handle massive KitBash3D libraries, I engineered a custom batch-processing HDA.\nThe tool automatically parsed directories of raw OBJ and FBX files, ran them through our USD Asset Builder,\ncorrectly assigned and mapped textures and shader settings on the fly, and restructured the final USD primitive hierarchy based on strict naming conventions.\nThis eliminated days of repetitive manual asset prep.",
       "image": "assets/images/tools/KB3D_001.webp",
-      "imageAlt": "War Robots Frontiers — Automated Kitbash Batch Ingest HDA in Houdini"
+      "imageAlt": "War Robots Frontiers — Automated KitBash3D Batch Ingest HDA in Houdini"
     },
     {
       "title": "Unreal Engine Asset Integration",
@@ -52,21 +52,21 @@
     },
     {
       "title": "USD Asset Builder Optimization & Path Resolving",
-      "body": "I maintained, refined, and expanded our studio's existing Solaris Asset Builder toolset to support the heavy ingest requirements.\nBecause the project relied on a custom JSON-based asset/shot resolver, I designed all file-handling and caching nodes to strictly adhere to\nthese relative environment paths, ensuring seamless data portability across the entire pipeline."
+      "body": "Our studio's existing Solaris Asset Builder toolset was maintained, refined, and expanded to support the heavy ingest requirements.\nBecause the project relied on a custom JSON-based asset/shot resolver, every file-handling and caching node adhered strictly to\nthese relative environment paths, ensuring seamless data portability across the entire pipeline."
     },
     {
       "title": "Asset Gallery HDA",
-      "body": "With hundreds of assets available, artists faced a challenge in visual tracking. To solve this, I developed an interactive Asset Gallery HDA within Solaris.\nThe tool directly queried and filtered by custom tags the JSON resolver’s asset database, dynamically instancing and organizing the available USD files into a clean,\nvisual grid inside a single node.\nThis allowed layout artists to instantly see and select the exact kit pieces they needed for environment dressing.",
+      "body": "With hundreds of assets available, artists faced a challenge in visual tracking. To solve this, I developed an interactive Asset Gallery HDA within Solaris.\nThe tool directly queried the JSON resolver's asset database and filtered results by custom tags, dynamically instancing and organizing the available USD files into a clean,\nvisual grid inside a single node.\nThis allowed layout artists to instantly see and select the exact kit pieces they needed for environment dressing.",
       "image": "assets/images/tools/ASSET_TABLE_001.webp",
       "imageAlt": "War Robots Frontiers — Interactive Solaris USD Asset Gallery HDA"
     },
     {
       "title": "Render Management, Optimization & Karma Debugging",
-      "body": "I was fully responsible for overseeing the render workflow to guarantee that all frames were delivered on schedule.\nThis involved continuous render resource optimization and heavily profiling scenes to reduce memory usage.\nWhen encountering renderer-specific bottlenecks, I actively reverse-engineered and resolved Karma bugs, ensuring production stability under an intense timeline."
+      "body": "Full ownership of the render workflow ensured every frame was delivered on schedule.\nContinuous render resource tuning and deep scene profiling kept memory usage under control.\nWhen renderer-specific bottlenecks surfaced, Karma bugs were actively reverse-engineered and resolved to preserve production stability under an intense timeline."
     },
     {
       "title": "Render Layers & Editorial Delivery",
-      "body": "I structured the final render layers and AOV breakdowns to match the exact requirements of the compositing team, providing custom utility passes whenever requested.\nI also took charge of quality control and pipeline consistency, maintaining global color management (ACES) if something went wrong and automating the output formatting for daily\neditorial deliveries and reviews."
+      "body": "Final render layers and AOV breakdowns matched the exact requirements of the compositing team, supplemented with custom utility passes whenever requested.\nQuality control and pipeline consistency also covered maintaining global color management (ACES), resolving issues as they arose, and automating output formatting for daily\neditorial deliveries and reviews."
     }
   ]
 }

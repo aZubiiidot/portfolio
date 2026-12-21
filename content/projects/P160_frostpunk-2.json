@@ -36,7 +36,7 @@
     "title": "Frostpunk 2 — Video Breakdown / Trailer"
   },
   "seoDescription": "Frostpunk 2 (Cinematic) breakdown by Jákli-Pallai István — Pipeline Support / Lighting and Render Specialist. Stack: Houdini (Early Solaris/USD), Redshift.",
-  "summary": "This project was a 90-second, story-driven cinematic teaser for a high-profile game client,\nproduced under high-quality standards and reasonable deadlines.\nThis production marked our studio's transitional \"hybrid\" step into Houdini’s Solaris and USD-based ecosystem.\nBecause the official Redshift integration for Solaris was highly experimental and lacked production-ready features at the time,\nI engineered a custom Redshift render LOP node from scratch using base USD primitives and the Redshift documentation.\nThis custom node successfully resolved production bottlenecks, enabling full AOV generation, Light ID layers, matte breakdowns,\nand stable rendering across a large production team.",
+  "summary": "This project was a 90-second, story-driven cinematic teaser for a high-profile game client,\nproduced to high quality standards on a reasonable schedule.\nThis production marked our studio's transitional \"hybrid\" step into Houdini's Solaris and USD-based ecosystem.\nBecause the official Redshift integration for Solaris was highly experimental and lacked production-ready features at the time,\nI engineered a custom Redshift render LOP node from scratch using base USD primitives and the Redshift documentation.\nThis custom node successfully resolved production bottlenecks, enabling full AOV generation, Light ID layers, matte breakdowns,\nand stable rendering across a large production team.",
   "tasksIntro": "",
   "tasks": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "title": "Early USD Pipeline, Lookdev Integration",
-      "body": "As this was my first major project utilizing Solaris, I spearheaded the look development and USD asset integration pipeline.\nI managed the ingestion of external assets, rebuilt their shading networks within the USD context,\nand ensured consistent visual fidelity under the new real-time layout workflow."
+      "body": "As this was my first major project using Solaris, I spearheaded the look development and USD asset integration pipeline.\nI managed the ingestion of external assets, rebuilt their shading networks within the USD context,\nand ensured consistent visual fidelity under the new real-time layout workflow."
     },
     {
       "title": "Maya to Houdini Animation Synchronization",

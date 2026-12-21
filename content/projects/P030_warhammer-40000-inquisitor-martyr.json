@@ -5,8 +5,8 @@
   "legacyRedirects": [
     "portfolio/pages/P030_Warhammer_40000_Inquisitor_Martyr.html"
   ],
-  "title": "Warhammer 40.000 - Inquisitor Martyr",
-  "cardTitle": "Warhammer 40000: Inquisitor - Martyr",
+  "title": "Warhammer 40,000: Inquisitor - Martyr",
+  "cardTitle": "Warhammer 40,000: Inquisitor - Martyr",
   "category": "Cinematic",
   "client": "NeocoreGames",
   "studio": "Ionart Studios",
@@ -29,9 +29,9 @@
     "provider": "youtube",
     "id": "GbzUuPRFg-M",
     "aspect": "16x9",
-    "title": "Warhammer 40000: Inquisitor - Martyr — Video Breakdown / Trailer"
+    "title": "Warhammer 40,000: Inquisitor - Martyr — Video Breakdown / Trailer"
   },
-  "seoDescription": "Warhammer 40000: Inquisitor - Martyr (Cinematic) breakdown by Jákli-Pallai István — VFX Compositor. Stack: Fusion Studio.",
+  "seoDescription": "Warhammer 40,000: Inquisitor - Martyr (Cinematic) breakdown by Jákli-Pallai István — VFX Compositor. Stack: Fusion Studio.",
   "summary": "A 3-minute high-end cinematic trailer set in the Warhammer 40,000 universe.\nOperating strictly within the post-production stage using Fusion Studio, my role focused on the\nfinal pixel integration of heavy atmospheric and action-heavy shots.\nI was responsible for blending multi-pass renders, integrating complex VFX elements, executing the final color grade\nto match the grimdark aesthetic, and maintaining a constant technical feedback loop with the rendering team to ensure\nall necessary asset passes were correctly delivered.",
   "tasksIntro": "",
   "tasks": [

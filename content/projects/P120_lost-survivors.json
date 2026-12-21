@@ -32,12 +32,12 @@
     "title": "Lost Survivors — Video Breakdown / Trailer"
   },
   "seoDescription": "Lost Survivors (Cinematic) breakdown by Jákli-Pallai István — 3D Generalist. Stack: Maya, Redshift. Focus: Asset Shading and Lookdev, Set Dressing.",
-  "summary": "A 20-second cinematic trailer for a mobile game title. Utilizing a native Maya and Redshift workflow, the production demanded a fast turnaround.\nMy responsibilities were focused on the front-end asset preparation and the technical backend of the rendering stage: handling shading, lookdev,\nminor set dressing, and structuring the final render layers.",
+  "summary": "A 20-second cinematic trailer for a mobile game title. Using a native Maya and Redshift workflow, the production demanded a fast turnaround.\nMy responsibilities were focused on the front-end asset preparation and the technical backend of the rendering stage: handling shading, lookdev,\nminor set dressing, and structuring the final render layers.",
   "tasksIntro": "",
   "tasks": [
     {
-      "title": "Asset Shading & Lookdevelopment",
-      "body": "I rebuilt and fine-tuned material networks inside Maya, optimizing shaders for the Redshift engine\nto ensure high-quality visuals fitting for a mobile game cinematic."
+      "title": "Asset Shading & Lookdev",
+      "body": "I rebuilt and fine-tuned material networks inside Maya, optimizing shaders for the Redshift engine\nto ensure high-quality visuals suited to a mobile game cinematic."
     },
     {
       "title": "Environment Set Dressing",
